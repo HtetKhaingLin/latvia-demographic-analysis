@@ -1,0 +1,16 @@
+indicator,value,unit,basis
+start_population,1883103.0,people,Report p.4
+end_population,1871987.0,people,Report p.4
+midyear_population,1877545.0,people,Report p.4
+live_births,14490.0,people,Report p.7
+deaths,28031.0,people,Report p.7
+immigration,18710.0,people,Report p.7
+emigration,16295.0,people,Report p.7
+natural_change,-13541.0,people,Births minus deaths
+net_migration,2415.0,people,Immigration minus emigration
+component_population_change,-11126.0,people,Natural change plus net migration
+stock_population_change,-11116.0,people,End minus start population
+total_fertility_rate,1.55,children per woman,Report p.9
+age65_share,21.2,percent,Report p.5
+male_life_expectancy,70.1,years,Report p.15
+female_life_expectancy,80.1,years,Report p.15

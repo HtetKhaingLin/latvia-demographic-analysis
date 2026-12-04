@@ -1,0 +1,2206 @@
+chart_id,chart_title,series_id,series_label,point_index,category,value
+1,"Gender   Structure, Latvia 2023",1,series_1,0,pM,0.4636602251876786
+1,"Gender   Structure, Latvia 2023",1,series_1,1,pF,0.5363397415241712
+2,"Biological  Generation Structure ,  Latvia 2023",1,series_1,0,Children,0.1579970120556365
+2,"Biological  Generation Structure ,  Latvia 2023",1,series_1,1,Parents,0.4223211693994019
+2,"Biological  Generation Structure ,  Latvia 2023",1,series_1,2,Grandparents,0.4196818185449616
+3,"Economical Generation Structure,  Latvia 2023",1,series_1,0,pre-productive ,0.2109547307787563
+3,"Economical Generation Structure,  Latvia 2023",1,series_1,1,productive,0.5774474113802865
+3,"Economical Generation Structure,  Latvia 2023",1,series_1,2,post-productive ,0.21159785784095722
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,0,0,-7708.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,1,1,-8632.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,2,2,-9176.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,3,3,-9537.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,4,4,-10068.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,5,5,-10702.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,6,6,-11382.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,7,7,-11664.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,8,8,-11591.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,9,9,-11111.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,10,10,-10605.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,11,11,-10077.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,12,12,-9789.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,13,13,-10158.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,14,14,-10838.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,15,15,-11068.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,16,16,-10538.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,17,17,-10114.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,18,18,-9735.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,19,19,-9498.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,20,20,-9321.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,21,21,-8889.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,22,22,-8927.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,23,23,-8838.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,24,24,-8289.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,25,25,-8095.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,26,26,-8376.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,27,27,-8915.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,28,28,-9606.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,29,29,-10305.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,30,30,-11519.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,31,31,-12622.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,32,32,-13218.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,33,33,-13766.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,34,34,-14258.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,35,35,-14611.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,36,36,-14602.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,37,37,-14365.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,38,38,-14125.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,39,39,-14216.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,40,40,-13785.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,41,41,-13012.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,42,42,-12676.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,43,43,-12338.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,44,44,-12023.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,45,45,-12070.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,46,46,-12343.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,47,47,-12511.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,48,48,-12559.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,49,49,-12542.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,50,50,-12658.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,51,51,-12802.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,52,52,-12540.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,53,53,-12188.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,54,54,-11990.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,55,55,-11844.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,56,56,-11626.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,57,57,-11475.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,58,58,-11536.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,59,59,-11763.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,60,60,-11960.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,61,61,-12161.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,62,62,-12026.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,63,63,-11615.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,64,64,-11403.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,65,65,-11032.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,66,66,-10152.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,67,67,-9500.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,68,68,-8997.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,69,69,-8221.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,70,70,-7665.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,71,71,-7389.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,72,72,-7009.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,73,73,-6812.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,74,74,-6431.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,75,75,-5778.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,76,76,-4921.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,77,77,-4117.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,78,78,-3833.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,79,79,-3838.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,80,80,-3763.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,81,81,-3772.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,82,82,-3579.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,83,83,-3248.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,84,84,-2897.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,85,85,-2503.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,86,86,-2058.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,87,87,-1603.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,88,88,-1212.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,89,89,-965.0
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,90,90,-777.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,91,91,-621.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,92,92,-490.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,93,93,-347.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,94,94,-245.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,95,95,-173.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,96,96,-110.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,97,97,-55.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,98,98,-34.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,99,99,-25.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,100,100,-12.5
+4,"Population pyrami Latvia, mid-year 2023",1,males SM2023,101,101+,0.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,0,0,7358.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,1,1,8166.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,2,2,8620.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,3,3,9011.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,4,4,9427.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,5,5,9863.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,6,6,10469.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,7,7,10768.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,8,8,10762.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,9,9,10531.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,10,10,10031.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,11,11,9406.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,12,12,9107.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,13,13,9600.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,14,14,10481.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,15,15,10644.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,16,16,10160.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,17,17,9660.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,18,18,9136.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,19,19,8875.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,20,20,8800.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,21,21,8559.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,22,22,8550.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,23,23,8326.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,24,24,7809.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,25,25,7601.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,26,26,7700.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,27,27,8152.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,28,28,8910.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,29,29,9741.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,30,30,10833.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,31,31,11748.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,32,32,12440.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,33,33,12915.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,34,34,13198.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,35,35,13676.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,36,36,13893.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,37,37,13582.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,38,38,13427.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,39,39,13612.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,40,40,13181.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,41,41,12598.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,42,42,12367.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,43,43,12315.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,44,44,12321.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,45,45,12385.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,46,46,12655.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,47,47,12989.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,48,48,13210.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,49,49,13264.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,50,50,13362.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,51,51,13737.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,52,52,13860.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,53,53,13532.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,54,54,13332.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,55,55,13338.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,56,56,13457.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,57,57,13292.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,58,58,13495.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,59,59,14166.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,60,60,14647.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,61,61,15137.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,62,62,15367.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,63,63,15338.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,64,64,15031.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,65,65,14608.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,66,66,14187.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,67,67,13896.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,68,68,13600.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,69,69,12837.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,70,70,12394.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,71,71,12490.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,72,72,12153.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,73,73,12331.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,74,74,12122.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,75,75,11010.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,76,76,9899.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,77,77,8889.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,78,78,8663.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,79,79,8930.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,80,80,9349.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,81,81,9690.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,82,82,9466.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,83,83,8940.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,84,84,8297.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,85,85,7435.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,86,86,6369.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,87,87,5214.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,88,88,4129.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,89,89,3476.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,90,90,3036.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,91,91,2516.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,92,92,1968.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,93,93,1512.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,94,94,1149.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,95,95,858.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,96,96,605.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,97,97,370.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,98,98,233.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,99,99,153.0
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,100,100,87.5
+4,"Population pyrami Latvia, mid-year 2023",2,females  SF2023,101,101+,0.0
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,0,10 to 14,0.0
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,1,15,1.0966005383311734
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,2,16,3.0829745388826875
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,3,17,6.149116064565718
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,4,18,11.04109160981199
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,5,19,16.40986500023852
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,6,20,19.634553055568603
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,7,21,30.019685039370078
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,8,22,34.26323689250039
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,9,23,45.64360770577933
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,10,24,53.40544194693256
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,11,25,59.42844156582012
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,12,26,69.75113915177008
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,13,27,79.53216374269006
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,14,28,91.27484537320603
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,15,29,113.3307721859393
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,16,30,129.19352716747795
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,17,31,123.36861242776443
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,18,32,127.44556884391292
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,19,33,111.672278338945
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,20,34,93.72273263871067
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,21,35,77.4485368780578
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,22,36,67.24262671830446
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,23,37,48.39033800892247
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,24,38,40.572977158343015
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,25,39,31.06413607606925
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,26,40,23.909626000804302
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,27,41,16.122647281102672
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,28,42,10.528640848181416
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,29,43,6.553958441945334
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,30,44,3.305906553041434
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,31,45,2.048325304403899
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,32,46,0.6349962297098861
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,33,47,0.6468566808166566
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,34,48,0.56838942795664
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,35,49,0.1623178996063791
+5,"Age-specific fertility rate, Latvia , Year 2023 Age of mother Age-specific fertility rate, fX",1,Age-specific fertility rate fX,36,50+,0.018988643736121146
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,0,0,2.8539923461114354
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,1,1,0.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,2,2,0.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,3,3,0.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,4,4,0.1986491855383393
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,5,5,0.09344047841524948
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,6,6,0.08785802143735723
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,7,7,0.08573388203017832
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,8,8,0.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,9,9,0.09000090000900009
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,10,10,0.09429069822262034
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,11,11,0.09923096005953858
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,12,12,0.10215026303692733
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,13,13,0.09843973027513905
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,14,14,0.46133973057759736
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,15,15,0.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,16,16,0.4744733345985956
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,17,17,0.5932077710218003
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,18,18,1.1299435028248588
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,19,19,0.9475679090334808
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,20,20,1.5019041999678162
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,21,21,0.7874458630969121
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,22,22,1.0081209745169422
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,23,23,1.357696441703909
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,24,24,0.8444927011702256
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,25,25,1.4823965410747375
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,26,26,1.0744344296543902
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,27,27,1.1216420840109922
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,28,28,1.561442773122365
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,29,29,1.4555334530105284
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,30,30,2.517579651011373
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,31,31,2.3767082590612003
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,32,32,1.5886825282747665
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,33,33,1.8160026150437656
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,34,34,3.156012203247186
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,35,35,3.422079255355554
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,36,36,4.109026160799891
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,37,37,3.4110685694396103
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,38,38,3.610619469026549
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,39,39,4.994196883902508
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,40,40,6.165898951797178
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,41,41,6.225023055640947
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,42,42,6.153360681603029
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,43,43,5.835629761711785
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,44,44,5.821932049735933
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,45,45,6.544882150697983
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,46,46,6.2383537227578385
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,47,47,8.312684837343138
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,48,48,8.599410781113146
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,49,49,9.328283834961132
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,50,50,10.585772405893275
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,51,51,10.54522730823309
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,52,52,11.084529505582138
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,53,53,12.471283229405973
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,54,54,12.009507526792044
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,55,55,16.6321921566972
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,56,56,13.24560271792887
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,57,57,17.951287525598012
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,58,58,17.68300611103888
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,59,59,18.95694308666638
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,60,60,21.321070234113712
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,61,61,23.681289314640463
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,62,62,24.61231447220721
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,63,63,24.537236332328884
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,64,64,27.184636295874075
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,65,65,33.174711080897346
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,66,66,34.2789598108747
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,67,67,36.524393452976156
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,68,68,40.9025230632433
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,69,69,38.314176245210724
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,70,70,40.57139129867589
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,71,71,47.90581230123824
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,72,72,52.78927093736625
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,73,73,54.6095126247798
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,74,74,56.44534287047116
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,75,75,52.95491909665138
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,76,76,59.331504622574414
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,77,77,65.82462958464902
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,78,78,77.99660884309378
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,79,79,83.88693500065129
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,80,80,86.63300558065373
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,81,81,97.03075291622481
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,82,82,90.2486728136351
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,83,83,104.97152531937817
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,84,84,121.85018985157059
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,85,85,130.24370755093886
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,86,86,140.42759961127308
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,87,87,169.05801621958827
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,88,88,166.5979381443299
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,89,89,204.14507772020727
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,90,90,261.09324758842445
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,91,91,249.39662107803701
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,92,92,262.99694189602445
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,93,93,322.3021582733813
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,94,94,305.49898167006114
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,95,95,334.2939481268011
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,96,96,280.5429864253394
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,97,97,360.36036036036035
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,98,98,463.768115942029
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,99,99,470.5882352941176
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,100,100,400.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,101,101,214.28571428571428
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,102,102,250.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,103,103,250.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,104,104,0.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,105,105,0.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,106,106,0.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,107,107,0.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,0,0,2.03845892505266
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,1,1,0.2449029572032082
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,2,2,0.11600255205614524
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,3,3,0.33292642326045946
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,4,4,0.21215657154980377
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,5,5,0.10138389009986314
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,6,6,0.19103109030994794
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,7,7,0.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,8,8,0.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,9,9,0.09495323553150074
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,10,10,0.09969095803010666
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,11,11,0.1063094668580237
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,12,12,0.21961128802020424
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,13,13,0.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,14,14,0.19081238372370365
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,15,15,0.375780919723801
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,16,16,0.4921259842519685
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,17,17,0.10351431085347548
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,18,18,0.3283712784588441
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,19,19,0.22533941749760575
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,20,20,0.3408897221748764
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,21,21,0.11683607898118939
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,22,22,0.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,23,23,0.24019696150843692
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,24,24,0.12805736970162632
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,25,25,0.3946849098802789
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,26,26,0.12986169729238362
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,27,27,0.24532352039251765
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,28,28,0.6734006734006734
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,29,29,0.30796078632654106
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,30,30,0.27693159789531985
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,31,31,0.5958207430735838
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,32,32,0.6430609702182388
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,33,33,0.6968641114982579
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,34,34,1.591089896579157
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,35,35,1.462362446532373
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,36,36,1.0796415590024113
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,37,37,1.325283463407451
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,38,38,1.3405824085797275
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,39,39,1.2488980311489861
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,40,40,1.2896863027728256
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,41,41,1.9843632178433943
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,42,42,1.6171417020416412
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,43,43,1.70516828386992
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,44,44,2.0289737450797385
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,45,45,2.1800565199838515
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,46,46,2.0544427324088343
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,47,47,2.001693740857649
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,48,48,2.8008023920366374
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,49,49,3.5432922462211165
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,50,50,3.517437509354887
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,51,51,3.202911737943585
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,52,52,3.823815879658021
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,53,53,4.13818584888232
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,54,54,3.82523907744234
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,55,55,4.273504273504274
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,56,56,4.978821431225385
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,57,57,4.965392717424014
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,58,58,5.557613931085587
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,59,59,6.141465480728505
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,60,60,7.0319167093360635
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,61,61,7.398843930635838
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,62,62,9.175207418252807
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,63,63,7.758508280088669
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,64,64,10.178624887735756
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,65,65,12.732313379197041
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,66,66,11.277533039647578
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,67,67,14.104778353483017
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,68,68,15.440608801147016
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,69,69,16.125262911895305
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,70,70,17.831208649346458
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,71,71,20.25620496397118
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,72,72,20.159631366740722
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,73,73,25.219965129951753
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,74,74,25.737265415549597
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,75,75,27.42836383452159
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,76,76,28.18324157785747
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,77,77,31.16211047361908
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,78,78,42.36163213481849
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,79,79,44.902301102961765
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,80,80,45.45940742325382
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,81,81,56.55022960631546
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,82,82,61.58884428480879
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,83,83,67.11034058497847
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,84,84,80.1494516090153
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,85,85,90.64622419474145
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,86,86,107.38676505220191
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,87,87,118.91062523973916
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,88,88,146.5068410219155
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,89,89,155.9263521288838
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,90,90,175.53103902519348
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,91,91,196.3043910192728
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,92,92,222.50444500889003
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,93,93,222.8099173553719
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,94,94,294.0408873423228
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,95,95,307.69230769230774
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,96,96,351.77539223782003
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,97,97,404.8582995951417
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,98,98,381.1563169164882
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,99,99,372.54901960784315
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,100,100,662.8571428571428
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,101,101,308.51063829787233
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,102,102,319.1489361702128
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,103,103,304.34782608695656
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,104,104,333.3333333333333
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,105,105,333.3333333333333
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,106,106,0.0
+6,"Gender-and-age-mortality  rates Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,107,107,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,0,0,2.8539923461114354
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,1,1,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,2,2,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,3,3,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,4,4,0.1986491855383393
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,5,5,0.09344047841524948
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,6,6,0.08785802143735723
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,7,7,0.08573388203017832
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,8,8,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,9,9,0.09000090000900009
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,10,10,0.09429069822262034
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,11,11,0.09923096005953858
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,12,12,0.10215026303692733
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,13,13,0.09843973027513905
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,14,14,0.46133973057759736
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,15,15,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,16,16,0.4744733345985956
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,17,17,0.5932077710218003
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,18,18,1.1299435028248588
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,19,19,0.9475679090334808
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,20,20,1.5019041999678162
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,21,21,0.7874458630969121
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,22,22,1.0081209745169422
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,23,23,1.357696441703909
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,24,24,0.8444927011702256
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,25,25,1.4823965410747375
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,26,26,1.0744344296543902
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,27,27,1.1216420840109922
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,28,28,1.561442773122365
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,29,29,1.4555334530105284
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,30,30,2.517579651011373
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,31,31,2.3767082590612003
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,32,32,1.5886825282747665
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,33,33,1.8160026150437656
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,34,34,3.156012203247186
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,35,35,3.422079255355554
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,36,36,4.109026160799891
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,37,37,3.4110685694396103
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,38,38,3.610619469026549
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,39,39,4.994196883902508
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,40,40,6.165898951797178
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,41,41,6.225023055640947
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,42,42,6.153360681603029
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,43,43,5.835629761711785
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,44,44,5.821932049735933
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,45,45,6.544882150697983
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,46,46,6.2383537227578385
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,47,47,8.312684837343138
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,48,48,8.599410781113146
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,49,49,9.328283834961132
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,50,50,10.585772405893275
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,51,51,10.54522730823309
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,52,52,11.084529505582138
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,53,53,12.471283229405973
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,54,54,12.009507526792044
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,55,55,16.6321921566972
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,56,56,13.24560271792887
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,57,57,17.951287525598012
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,58,58,17.68300611103888
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,59,59,18.95694308666638
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,60,60,21.321070234113712
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,61,61,23.681289314640463
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,62,62,24.61231447220721
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,63,63,24.537236332328884
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,64,64,27.184636295874075
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,65,65,33.174711080897346
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,66,66,34.2789598108747
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,67,67,36.524393452976156
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,68,68,40.9025230632433
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,69,69,38.314176245210724
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,70,70,40.57139129867589
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,71,71,47.90581230123824
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,72,72,52.78927093736625
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,73,73,54.6095126247798
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,74,74,56.44534287047116
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,75,75,52.95491909665138
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,76,76,59.331504622574414
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,77,77,65.82462958464902
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,78,78,77.99660884309378
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,79,79,83.88693500065129
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,80,80,86.63300558065373
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,81,81,97.03075291622481
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,82,82,90.2486728136351
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,83,83,104.97152531937817
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,84,84,121.85018985157059
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,85,85,130.24370755093886
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,86,86,140.42759961127308
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,87,87,169.05801621958827
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,88,88,166.5979381443299
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,89,89,204.14507772020727
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,90,90,261.09324758842445
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,91,91,249.39662107803701
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,92,92,262.99694189602445
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,93,93,322.3021582733813
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,94,94,305.49898167006114
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,95,95,334.2939481268011
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,96,96,280.5429864253394
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,97,97,360.36036036036035
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,98,98,463.768115942029
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,99,99,470.5882352941176
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,100,100,400.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,101,101,214.28571428571428
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,102,102,250.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,103,103,250.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,104,104,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,105,105,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,106,106,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",1,gender-and - age-specific mortality rate (male) mMX,107,107,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,0,0,2.03845892505266
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,1,1,0.2449029572032082
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,2,2,0.11600255205614524
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,3,3,0.33292642326045946
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,4,4,0.21215657154980377
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,5,5,0.10138389009986314
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,6,6,0.19103109030994794
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,7,7,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,8,8,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,9,9,0.09495323553150074
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,10,10,0.09969095803010666
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,11,11,0.1063094668580237
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,12,12,0.21961128802020424
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,13,13,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,14,14,0.19081238372370365
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,15,15,0.375780919723801
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,16,16,0.4921259842519685
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,17,17,0.10351431085347548
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,18,18,0.3283712784588441
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,19,19,0.22533941749760575
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,20,20,0.3408897221748764
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,21,21,0.11683607898118939
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,22,22,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,23,23,0.24019696150843692
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,24,24,0.12805736970162632
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,25,25,0.3946849098802789
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,26,26,0.12986169729238362
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,27,27,0.24532352039251765
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,28,28,0.6734006734006734
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,29,29,0.30796078632654106
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,30,30,0.27693159789531985
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,31,31,0.5958207430735838
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,32,32,0.6430609702182388
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,33,33,0.6968641114982579
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,34,34,1.591089896579157
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,35,35,1.462362446532373
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,36,36,1.0796415590024113
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,37,37,1.325283463407451
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,38,38,1.3405824085797275
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,39,39,1.2488980311489861
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,40,40,1.2896863027728256
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,41,41,1.9843632178433943
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,42,42,1.6171417020416412
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,43,43,1.70516828386992
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,44,44,2.0289737450797385
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,45,45,2.1800565199838515
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,46,46,2.0544427324088343
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,47,47,2.001693740857649
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,48,48,2.8008023920366374
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,49,49,3.5432922462211165
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,50,50,3.517437509354887
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,51,51,3.202911737943585
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,52,52,3.823815879658021
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,53,53,4.13818584888232
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,54,54,3.82523907744234
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,55,55,4.273504273504274
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,56,56,4.978821431225385
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,57,57,4.965392717424014
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,58,58,5.557613931085587
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,59,59,6.141465480728505
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,60,60,7.0319167093360635
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,61,61,7.398843930635838
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,62,62,9.175207418252807
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,63,63,7.758508280088669
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,64,64,10.178624887735756
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,65,65,12.732313379197041
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,66,66,11.277533039647578
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,67,67,14.104778353483017
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,68,68,15.440608801147016
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,69,69,16.125262911895305
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,70,70,17.831208649346458
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,71,71,20.25620496397118
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,72,72,20.159631366740722
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,73,73,25.219965129951753
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,74,74,25.737265415549597
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,75,75,27.42836383452159
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,76,76,28.18324157785747
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,77,77,31.16211047361908
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,78,78,42.36163213481849
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,79,79,44.902301102961765
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,80,80,45.45940742325382
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,81,81,56.55022960631546
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,82,82,61.58884428480879
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,83,83,67.11034058497847
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,84,84,80.1494516090153
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,85,85,90.64622419474145
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,86,86,107.38676505220191
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,87,87,118.91062523973916
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,88,88,146.5068410219155
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,89,89,155.9263521288838
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,90,90,175.53103902519348
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,91,91,196.3043910192728
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,92,92,222.50444500889003
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,93,93,222.8099173553719
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,94,94,294.0408873423228
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,95,95,307.69230769230774
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,96,96,351.77539223782003
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,97,97,404.8582995951417
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,98,98,381.1563169164882
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,99,99,372.54901960784315
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,100,100,662.8571428571428
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,101,101,308.51063829787233
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,102,102,319.1489361702128
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,103,103,304.34782608695656
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,104,104,333.3333333333333
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,105,105,333.3333333333333
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,106,106,0.0
+7,"Gender-and-age-mortality  rates in Logarithmic Scale, Latvia, 2023",2,gender-and - age-specific mortality rate (female) mFX,107,107,0.0
+8,"Mean Age  at First Marriage, Latvia 2023 Age ",1,series_1,0,male,32.9
+8,"Mean Age  at First Marriage, Latvia 2023 Age ",1,series_1,1,female,30.5
+9,"Crude Marriage and Divorce Rate, Latvia 2023",1,series_1,0,Crude Marriage Rate,5.6
+9,"Crude Marriage and Divorce Rate, Latvia 2023",1,series_1,1,Crude Divorce Rate,2.8
+10,"Education Attainment,  Latvia 2023",1,Male,0,Short-cycle tertiary education,4255.0
+10,"Education Attainment,  Latvia 2023",1,Male,1,Bachelor's or equivalent level,20193.0
+10,"Education Attainment,  Latvia 2023",1,Male,2,Master's or equivalent level,6205.0
+10,"Education Attainment,  Latvia 2023",1,Male,3,Doctoral or equivalent level,1278.0
+10,"Education Attainment,  Latvia 2023",2,Female,0,Short-cycle tertiary education,8689.0
+10,"Education Attainment,  Latvia 2023",2,Female,1,Bachelor's or equivalent level,22933.0
+10,"Education Attainment,  Latvia 2023",2,Female,2,Master's or equivalent level,9816.0
+10,"Education Attainment,  Latvia 2023",2,Female,3,Doctoral or equivalent level,1999.0
+11,Table probability of dying and surviving ,1,qMx,0,,0.0028499235816169532
+11,Table probability of dying and surviving ,1,qMx,1,,0.0
+11,Table probability of dying and surviving ,1,qMx,2,,0.0
+11,Table probability of dying and surviving ,1,qMx,3,,0.0
+11,Table probability of dying and surviving ,1,qMx,4,,0.00019862945609527838
+11,Table probability of dying and surviving ,1,qMx,5,,9.343611298973098e-05
+11,Table probability of dying and surviving ,1,qMx,6,,8.785416203438423e-05
+11,Table probability of dying and surviving ,1,qMx,7,,8.573020698598999e-05
+11,Table probability of dying and surviving ,1,qMx,8,,0.0
+11,Table probability of dying and surviving ,1,qMx,9,,8.999685004951186e-05
+11,Table probability of dying and surviving ,1,qMx,10,,9.42862529944577e-05
+11,Table probability of dying and surviving ,1,qMx,11,,9.922603683065745e-05
+11,Table probability of dying and surviving ,1,qMx,12,,0.00010214504587646722
+11,Table probability of dying and surviving ,1,qMx,13,,9.84348852438588e-05
+11,Table probability of dying and surviving ,1,qMx,14,,0.0004612333297669968
+11,Table probability of dying and surviving ,1,qMx,15,,0.0
+11,Table probability of dying and surviving ,1,qMx,16,,0.0004743607899264646
+11,Table probability of dying and surviving ,1,qMx,17,,0.0005930318580780192
+11,Table probability of dying and surviving ,1,qMx,18,,0.0011293053570439193
+11,Table probability of dying and surviving ,1,qMx,19,,0.0009471191083298969
+11,Table probability of dying and surviving ,1,qMx,20,,0.001500776906287915
+11,Table probability of dying and surviving ,1,qMx,21,,0.0007871359089659524
+11,Table probability of dying and surviving ,1,qMx,22,,0.00100761299128449
+11,Table probability of dying and surviving ,1,qMx,23,,0.0013567751888644564
+11,Table probability of dying and surviving ,1,qMx,24,,0.0008441362175654055
+11,Table probability of dying and surviving ,1,qMx,25,,0.0014812983340487529
+11,Table probability of dying and surviving ,1,qMx,26,,0.0010738574316498939
+11,Table probability of dying and surviving ,1,qMx,27,,0.0011210132786488858
+11,Table probability of dying and surviving ,1,qMx,28,,0.001560224355601103
+11,Table probability of dying and surviving ,1,qMx,29,,0.001454474677950568
+11,Table probability of dying and surviving ,1,qMx,30,,0.002514413205179089
+11,Table probability of dying and surviving ,1,qMx,31,,0.0023738861242266207
+11,Table probability of dying and surviving ,1,qMx,32,,0.0015874212402041676
+11,Table probability of dying and surviving ,1,qMx,33,,0.0018143546799972432
+11,Table probability of dying and surviving ,1,qMx,34,,0.0031510372317999913
+11,Table probability of dying and surviving ,1,qMx,35,,0.0034162306155456346
+11,Table probability of dying and surviving ,1,qMx,36,,0.0041005956638019425
+11,Table probability of dying and surviving ,1,qMx,37,,0.003405257484261348
+11,Table probability of dying and surviving ,1,qMx,38,,0.003604109020492574
+11,Table probability of dying and surviving ,1,qMx,39,,0.004981746617628402
+11,Table probability of dying and surviving ,1,qMx,40,,0.006146928806214369
+11,Table probability of dying and surviving ,1,qMx,41,,0.0062056877413492195
+11,Table probability of dying and surviving ,1,qMx,42,,0.006134467529753107
+11,Table probability of dying and surviving ,1,qMx,43,,0.005818635547737094
+11,Table probability of dying and surviving ,1,qMx,44,,0.005805017444486915
+11,Table probability of dying and surviving ,1,qMx,45,,0.006523511058692089
+11,Table probability of dying and surviving ,1,qMx,46,,0.0062189355942070534
+11,Table probability of dying and surviving ,1,qMx,47,,0.008278230009546972
+11,Table probability of dying and surviving ,1,qMx,48,,0.008562541608301166
+11,Table probability of dying and surviving ,1,qMx,49,,0.009284910366756716
+11,Table probability of dying and surviving ,1,qMx,50,,0.010529940299503604
+11,Table probability of dying and surviving ,1,qMx,51,,0.010489821325992854
+11,Table probability of dying and surviving ,1,qMx,52,,0.011023322467551444
+11,Table probability of dying and surviving ,1,qMx,53,,0.012393839053769673
+11,Table probability of dying and surviving ,1,qMx,54,,0.011937681211694695
+11,Table probability of dying and surviving ,1,qMx,55,,0.016494640897512403
+11,Table probability of dying and surviving ,1,qMx,56,,0.013158265757734378
+11,Table probability of dying and surviving ,1,qMx,57,,0.0177911229822455
+11,Table probability of dying and surviving ,1,qMx,58,,0.017527579244964064
+11,Table probability of dying and surviving ,1,qMx,59,,0.01877839029291295
+11,Table probability of dying and surviving ,1,qMx,60,,0.02109538302621483
+11,Table probability of dying and surviving ,1,qMx,61,,0.02340308796531576
+11,Table probability of dying and surviving ,1,qMx,62,,0.02431190112961512
+11,Table probability of dying and surviving ,1,qMx,63,,0.024238645532137948
+11,Table probability of dying and surviving ,1,qMx,64,,0.02681845969965091
+11,Table probability of dying and surviving ,1,qMx,65,,0.03263046535282854
+11,Table probability of dying and surviving ,1,qMx,66,,0.03369809236151167
+11,Table probability of dying and surviving ,1,qMx,67,,0.03586542496194678
+11,Table probability of dying and surviving ,1,qMx,68,,0.04007730428862599
+11,Table probability of dying and surviving ,1,qMx,69,,0.037589473137645824
+11,Table probability of dying and surviving ,1,qMx,70,,0.039759390759817825
+11,Table probability of dying and surviving ,1,qMx,71,,0.046776435216566936
+11,Table probability of dying and surviving ,1,qMx,72,,0.05142011522794032
+11,Table probability of dying and surviving ,1,qMx,73,,0.05314518937580104
+11,Table probability of dying and surviving ,1,qMx,74,,0.054881859471924366
+11,Table probability of dying and surviving ,1,qMx,75,,0.05157723272631631
+11,Table probability of dying and surviving ,1,qMx,76,,0.0576056907008029
+11,Table probability of dying and surviving ,1,qMx,77,,0.0637049516537953
+11,Table probability of dying and surviving ,1,qMx,78,,0.07503243675163906
+11,Table probability of dying and surviving ,1,qMx,79,,0.08046478253341827
+11,Table probability of dying and surviving ,1,qMx,80,,0.08298642724957217
+11,Table probability of dying and surviving ,1,qMx,81,,0.09247190343140088
+11,Table probability of dying and surviving ,1,qMx,82,,0.08629605631250903
+11,Table probability of dying and surviving ,1,qMx,83,,0.09964984059549942
+11,Table probability of dying and surviving ,1,qMx,84,,0.11471901735568135
+11,Table probability of dying and surviving ,1,qMx,85,,0.12211854149199353
+11,Table probability of dying and surviving ,1,qMx,86,,0.1310134223786843
+11,Table probability of dying and surviving ,1,qMx,87,,0.15554009040671768
+11,Table probability of dying and surviving ,1,qMx,88,,0.1534600956719786
+11,Table probability of dying and surviving ,1,qMx,89,,0.1846559256531085
+11,Table probability of dying and surviving ,1,qMx,90,,0.22979090387434875
+11,Table probability of dying and surviving ,1,qMx,91,,0.22072916315567304
+11,Table probability of dying and surviving ,1,qMx,92,,0.23125575179259272
+11,Table probability of dying and surviving ,1,qMx,93,,0.275520750145006
+11,Table probability of dying and surviving ,1,qMx,94,,0.26324434491054194
+11,Table probability of dying and surviving ,1,qMx,95,,0.284156669508304
+11,Table probability of dying and surviving ,1,qMx,96,,0.24462652746107083
+11,Table probability of dying and surviving ,1,qMx,97,,0.30257504352670717
+11,Table probability of dying and surviving ,1,qMx,98,,0.37109062838270457
+11,Table probability of dying and surviving ,1,qMx,99,,0.3753652719997256
+11,Table probability of dying and surviving ,1,qMx,100,,0.3296799539643607
+11,Table probability of dying and surviving ,1,qMx,101,,0.1928822529946107
+11,Table probability of dying and surviving ,1,qMx,102,,0.22119921692859512
+11,Table probability of dying and surviving ,1,qMx,103,,0.22119921692859512
+11,Table probability of dying and surviving ,1,qMx,104,,0.0
+11,Table probability of dying and surviving ,1,qMx,105,,0.0
+11,Table probability of dying and surviving ,1,qMx,106,,0.0
+11,Table probability of dying and surviving ,1,qMx,107,,0.0
+11,Table probability of dying and surviving ,2,pMx,0,,0.997150076418383
+11,Table probability of dying and surviving ,2,pMx,1,,1.0
+11,Table probability of dying and surviving ,2,pMx,2,,1.0
+11,Table probability of dying and surviving ,2,pMx,3,,1.0
+11,Table probability of dying and surviving ,2,pMx,4,,0.9998013705439047
+11,Table probability of dying and surviving ,2,pMx,5,,0.9999065638870103
+11,Table probability of dying and surviving ,2,pMx,6,,0.9999121458379656
+11,Table probability of dying and surviving ,2,pMx,7,,0.999914269793014
+11,Table probability of dying and surviving ,2,pMx,8,,1.0
+11,Table probability of dying and surviving ,2,pMx,9,,0.9999100031499505
+11,Table probability of dying and surviving ,2,pMx,10,,0.9999057137470055
+11,Table probability of dying and surviving ,2,pMx,11,,0.9999007739631693
+11,Table probability of dying and surviving ,2,pMx,12,,0.9998978549541235
+11,Table probability of dying and surviving ,2,pMx,13,,0.9999015651147561
+11,Table probability of dying and surviving ,2,pMx,14,,0.999538766670233
+11,Table probability of dying and surviving ,2,pMx,15,,1.0
+11,Table probability of dying and surviving ,2,pMx,16,,0.9995256392100735
+11,Table probability of dying and surviving ,2,pMx,17,,0.999406968141922
+11,Table probability of dying and surviving ,2,pMx,18,,0.9988706946429561
+11,Table probability of dying and surviving ,2,pMx,19,,0.9990528808916701
+11,Table probability of dying and surviving ,2,pMx,20,,0.9984992230937121
+11,Table probability of dying and surviving ,2,pMx,21,,0.999212864091034
+11,Table probability of dying and surviving ,2,pMx,22,,0.9989923870087155
+11,Table probability of dying and surviving ,2,pMx,23,,0.9986432248111355
+11,Table probability of dying and surviving ,2,pMx,24,,0.9991558637824346
+11,Table probability of dying and surviving ,2,pMx,25,,0.9985187016659512
+11,Table probability of dying and surviving ,2,pMx,26,,0.9989261425683501
+11,Table probability of dying and surviving ,2,pMx,27,,0.9988789867213511
+11,Table probability of dying and surviving ,2,pMx,28,,0.9984397756443989
+11,Table probability of dying and surviving ,2,pMx,29,,0.9985455253220494
+11,Table probability of dying and surviving ,2,pMx,30,,0.9974855867948209
+11,Table probability of dying and surviving ,2,pMx,31,,0.9976261138757734
+11,Table probability of dying and surviving ,2,pMx,32,,0.9984125787597958
+11,Table probability of dying and surviving ,2,pMx,33,,0.9981856453200028
+11,Table probability of dying and surviving ,2,pMx,34,,0.9968489627682
+11,Table probability of dying and surviving ,2,pMx,35,,0.9965837693844544
+11,Table probability of dying and surviving ,2,pMx,36,,0.9958994043361981
+11,Table probability of dying and surviving ,2,pMx,37,,0.9965947425157387
+11,Table probability of dying and surviving ,2,pMx,38,,0.9963958909795074
+11,Table probability of dying and surviving ,2,pMx,39,,0.9950182533823716
+11,Table probability of dying and surviving ,2,pMx,40,,0.9938530711937856
+11,Table probability of dying and surviving ,2,pMx,41,,0.9937943122586508
+11,Table probability of dying and surviving ,2,pMx,42,,0.9938655324702469
+11,Table probability of dying and surviving ,2,pMx,43,,0.9941813644522629
+11,Table probability of dying and surviving ,2,pMx,44,,0.9941949825555131
+11,Table probability of dying and surviving ,2,pMx,45,,0.9934764889413079
+11,Table probability of dying and surviving ,2,pMx,46,,0.993781064405793
+11,Table probability of dying and surviving ,2,pMx,47,,0.991721769990453
+11,Table probability of dying and surviving ,2,pMx,48,,0.9914374583916988
+11,Table probability of dying and surviving ,2,pMx,49,,0.9907150896332433
+11,Table probability of dying and surviving ,2,pMx,50,,0.9894700597004964
+11,Table probability of dying and surviving ,2,pMx,51,,0.9895101786740071
+11,Table probability of dying and surviving ,2,pMx,52,,0.9889766775324486
+11,Table probability of dying and surviving ,2,pMx,53,,0.9876061609462303
+11,Table probability of dying and surviving ,2,pMx,54,,0.9880623187883053
+11,Table probability of dying and surviving ,2,pMx,55,,0.9835053591024876
+11,Table probability of dying and surviving ,2,pMx,56,,0.9868417342422656
+11,Table probability of dying and surviving ,2,pMx,57,,0.9822088770177545
+11,Table probability of dying and surviving ,2,pMx,58,,0.9824724207550359
+11,Table probability of dying and surviving ,2,pMx,59,,0.981221609707087
+11,Table probability of dying and surviving ,2,pMx,60,,0.9789046169737852
+11,Table probability of dying and surviving ,2,pMx,61,,0.9765969120346842
+11,Table probability of dying and surviving ,2,pMx,62,,0.9756880988703849
+11,Table probability of dying and surviving ,2,pMx,63,,0.975761354467862
+11,Table probability of dying and surviving ,2,pMx,64,,0.9731815403003491
+11,Table probability of dying and surviving ,2,pMx,65,,0.9673695346471715
+11,Table probability of dying and surviving ,2,pMx,66,,0.9663019076384883
+11,Table probability of dying and surviving ,2,pMx,67,,0.9641345750380532
+11,Table probability of dying and surviving ,2,pMx,68,,0.959922695711374
+11,Table probability of dying and surviving ,2,pMx,69,,0.9624105268623542
+11,Table probability of dying and surviving ,2,pMx,70,,0.9602406092401822
+11,Table probability of dying and surviving ,2,pMx,71,,0.9532235647834331
+11,Table probability of dying and surviving ,2,pMx,72,,0.9485798847720597
+11,Table probability of dying and surviving ,2,pMx,73,,0.946854810624199
+11,Table probability of dying and surviving ,2,pMx,74,,0.9451181405280756
+11,Table probability of dying and surviving ,2,pMx,75,,0.9484227672736837
+11,Table probability of dying and surviving ,2,pMx,76,,0.9423943092991971
+11,Table probability of dying and surviving ,2,pMx,77,,0.9362950483462047
+11,Table probability of dying and surviving ,2,pMx,78,,0.9249675632483609
+11,Table probability of dying and surviving ,2,pMx,79,,0.9195352174665817
+11,Table probability of dying and surviving ,2,pMx,80,,0.9170135727504278
+11,Table probability of dying and surviving ,2,pMx,81,,0.9075280965685991
+11,Table probability of dying and surviving ,2,pMx,82,,0.913703943687491
+11,Table probability of dying and surviving ,2,pMx,83,,0.9003501594045006
+11,Table probability of dying and surviving ,2,pMx,84,,0.8852809826443186
+11,Table probability of dying and surviving ,2,pMx,85,,0.8778814585080065
+11,Table probability of dying and surviving ,2,pMx,86,,0.8689865776213157
+11,Table probability of dying and surviving ,2,pMx,87,,0.8444599095932823
+11,Table probability of dying and surviving ,2,pMx,88,,0.8465399043280214
+11,Table probability of dying and surviving ,2,pMx,89,,0.8153440743468915
+11,Table probability of dying and surviving ,2,pMx,90,,0.7702090961256512
+11,Table probability of dying and surviving ,2,pMx,91,,0.779270836844327
+11,Table probability of dying and surviving ,2,pMx,92,,0.7687442482074073
+11,Table probability of dying and surviving ,2,pMx,93,,0.724479249854994
+11,Table probability of dying and surviving ,2,pMx,94,,0.7367556550894581
+11,Table probability of dying and surviving ,2,pMx,95,,0.715843330491696
+11,Table probability of dying and surviving ,2,pMx,96,,0.7553734725389292
+11,Table probability of dying and surviving ,2,pMx,97,,0.6974249564732928
+11,Table probability of dying and surviving ,2,pMx,98,,0.6289093716172954
+11,Table probability of dying and surviving ,2,pMx,99,,0.6246347280002744
+11,Table probability of dying and surviving ,2,pMx,100,,0.6703200460356393
+11,Table probability of dying and surviving ,2,pMx,101,,0.8071177470053893
+11,Table probability of dying and surviving ,2,pMx,102,,0.7788007830714049
+11,Table probability of dying and surviving ,2,pMx,103,,0.7788007830714049
+11,Table probability of dying and surviving ,2,pMx,104,,1.0
+11,Table probability of dying and surviving ,2,pMx,105,,1.0
+11,Table probability of dying and surviving ,2,pMx,106,,1.0
+11,Table probability of dying and surviving ,2,pMx,107,,1.0
+11,Table probability of dying and surviving ,3,qFx,0,,0.002036382678678672
+11,Table probability of dying and surviving ,3,qFx,1,,0.0002448729709219055
+11,Table probability of dying and surviving ,3,qFx,2,,0.0001159958240202208
+11,Table probability of dying and surviving ,3,qFx,3,,0.0003328710094085974
+11,Table probability of dying and surviving ,3,qFx,4,,0.0002121340679358541
+11,Table probability of dying and surviving ,3,qFx,5,,0.00010137875092697257
+11,Table probability of dying and surviving ,3,qFx,6,,0.00019101284503308946
+11,Table probability of dying and surviving ,3,qFx,7,,0.0
+11,Table probability of dying and surviving ,3,qFx,8,,0.0
+11,Table probability of dying and surviving ,3,qFx,9,,9.494872761572903e-05
+11,Table probability of dying and surviving ,3,qFx,10,,9.96859890516344e-05
+11,Table probability of dying and surviving ,3,qFx,11,,0.00010630381620690965
+11,Table probability of dying and surviving ,3,qFx,12,,0.00021958717522652105
+11,Table probability of dying and surviving ,3,qFx,13,,0.0
+11,Table probability of dying and surviving ,3,qFx,14,,0.00019079418019862793
+11,Table probability of dying and surviving ,3,qFx,15,,0.00037571032291727757
+11,Table probability of dying and surviving ,3,qFx,16,,0.0004920049101218016
+11,Table probability of dying and surviving ,3,qFx,17,,0.00010350895343202993
+11,Table probability of dying and surviving ,3,qFx,18,,0.0003283173705113107
+11,Table probability of dying and surviving ,3,qFx,19,,0.00022531403047798548
+11,Table probability of dying and surviving ,3,qFx,20,,0.0003408316258751709
+11,Table probability of dying and surviving ,3,qFx,21,,0.00011682925391232057
+11,Table probability of dying and surviving ,3,qFx,22,,0.0
+11,Table probability of dying and surviving ,3,qFx,23,,0.000240168116527828
+11,Table probability of dying and surviving ,3,qFx,24,,0.00012804917070663446
+11,Table probability of dying and surviving ,3,qFx,25,,0.0003946070320373085
+11,Table probability of dying and surviving ,3,qFx,26,,0.0001298532656272
+11,Table probability of dying and surviving ,3,qFx,27,,0.00024529343103829593
+11,Table probability of dying and surviving ,3,qFx,28,,0.0006731739900529554
+11,Table probability of dying and surviving ,3,qFx,29,,0.00030791337127100693
+11,Table probability of dying and surviving ,3,qFx,30,,0.0002768932558797621
+11,Table probability of dying and surviving ,3,qFx,31,,0.0005956432771423437
+11,Table probability of dying and surviving ,3,qFx,32,,0.0006428542508259971
+11,Table probability of dying and surviving ,3,qFx,33,,0.0006966213580953395
+11,Table probability of dying and surviving ,3,qFx,34,,0.0015898247841078517
+11,Table probability of dying and surviving ,3,qFx,35,,0.0014612937155906724
+11,Table probability of dying and surviving ,3,qFx,36,,0.001079058955740897
+11,Table probability of dying and surviving ,3,qFx,37,,0.0013244056630992151
+11,Table probability of dying and surviving ,3,qFx,38,,0.0013396842293885713
+11,Table probability of dying and surviving ,3,qFx,39,,0.0012481184825622327
+11,Table probability of dying and surviving ,3,qFx,40,,0.0012888550147983624
+11,Table probability of dying and surviving ,3,qFx,41,,0.0019823956708110435
+11,Table probability of dying and surviving ,3,qFx,42,,0.0016158348329584626
+11,Table probability of dying and surviving ,3,qFx,43,,0.0017037153104038083
+11,Table probability of dying and surviving ,3,qFx,44,,0.002026916769269138
+11,Table probability of dying and surviving ,3,qFx,45,,0.0021776819226675403
+11,Table probability of dying and surviving ,3,qFx,46,,0.0020523338094061705
+11,Table probability of dying and surviving ,3,qFx,47,,0.0019996916879966298
+11,Table probability of dying and surviving ,3,qFx,48,,0.002796883804267347
+11,Table probability of dying and surviving ,3,qFx,49,,0.0035370221939786672
+11,Table probability of dying and surviving ,3,qFx,50,,0.0035112585728361845
+11,Table probability of dying and surviving ,3,qFx,51,,0.003197787888015835
+11,Table probability of dying and surviving ,3,qFx,52,,0.0038165144051800493
+11,Table probability of dying and surviving ,3,qFx,53,,0.004129635356397543
+11,Table probability of dying and surviving ,3,qFx,54,,0.0038179321703006863
+11,Table probability of dying and surviving ,3,qFx,55,,0.00426438584795108
+11,Table probability of dying and surviving ,3,qFx,56,,0.004966447643946603
+11,Table probability of dying and surviving ,3,qFx,57,,0.004953085533431434
+11,Table probability of dying and surviving ,3,qFx,58,,0.0055421989648132275
+11,Table probability of dying and surviving ,3,qFx,59,,0.00612264522928796
+11,Table probability of dying and surviving ,3,qFx,60,,0.007007250633493722
+11,Table probability of dying and surviving ,3,qFx,61,,0.007371539865884569
+11,Table probability of dying and surviving ,3,qFx,62,,0.009133243642853617
+11,Table probability of dying and surviving ,3,qFx,63,,0.0077284887405068
+11,Table probability of dying and surviving ,3,qFx,64,,0.010126997997492615
+11,Table probability of dying and surviving ,3,qFx,65,,0.012651600394691709
+11,Table probability of dying and surviving ,3,qFx,66,,0.011214180042737776
+11,Table probability of dying and surviving ,3,qFx,67,,0.014005772001451033
+11,Table probability of dying and surviving ,3,qFx,68,,0.015322013778781285
+11,Table probability of dying and surviving ,3,qFx,69,,0.015995946877952028
+11,Table probability of dying and surviving ,3,qFx,70,,0.01767317336256169
+11,Table probability of dying and surviving ,3,qFx,71,,0.020052426291168546
+11,Table probability of dying and surviving ,3,qFx,72,,0.019957784659010436
+11,Table probability of dying and surviving ,3,qFx,73,,0.02490459854992133
+11,Table probability of dying and surviving ,3,qFx,74,,0.025408885234508016
+11,Table probability of dying and surviving ,3,qFx,75,,0.027055621938467223
+11,Table probability of dying and surviving ,3,qFx,76,,0.027789798853199654
+11,Table probability of dying and surviving ,3,qFx,77,,0.030681576330160998
+11,Table probability of dying and surviving ,3,qFx,78,,0.04147691486139349
+11,Table probability of dying and surviving ,3,qFx,79,,0.04390911370467154
+11,Table probability of dying and surviving ,3,qFx,80,,0.04444160963800281
+11,Table probability of dying and surviving ,3,qFx,81,,0.054980984630123575
+11,Table probability of dying and surviving ,3,qFx,82,,0.059730595534366104
+11,Table probability of dying and surviving ,3,qFx,83,,0.06490798295599565
+11,Table probability of dying and surviving ,3,qFx,84,,0.0770216045278902
+11,Table probability of dying and surviving ,3,qFx,85,,0.08665922838268214
+11,Table probability of dying and surviving ,3,qFx,86,,0.10182177814320426
+11,Table probability of dying and surviving ,3,qFx,87,,0.11211284808275668
+11,Table probability of dying and surviving ,3,qFx,88,,0.13628017641169066
+11,Table probability of dying and surviving ,3,qFx,89,,0.14437779719565946
+11,Table probability of dying and surviving ,3,qFx,90,,0.16098864532527635
+11,Table probability of dying and surviving ,3,qFx,91,,0.17823794038632879
+11,Table probability of dying and surviving ,3,qFx,92,,0.19948855153818457
+11,Table probability of dying and surviving ,3,qFx,93,,0.19973304830333027
+11,Table probability of dying and surviving ,3,qFx,94,,0.2547539803087834
+11,Table probability of dying and surviving ,3,qFx,95,,0.2648585194083155
+11,Table probability of dying and surviving ,3,qFx,96,,0.2965618981081828
+11,Table probability of dying and surviving ,3,qFx,97,,0.3329286715609643
+11,Table probability of dying and surviving ,3,qFx,98,,0.316928894294935
+11,Table probability of dying and surviving ,3,qFx,99,,0.311024122597234
+11,Table probability of dying and surviving ,3,qFx,100,,0.48462327601727084
+11,Table probability of dying and surviving ,3,qFx,101,,0.2654598620991814
+11,Table probability of dying and surviving ,3,qFx,102,,0.27323270069282646
+11,Table probability of dying and surviving ,3,qFx,103,,0.26239573617817347
+11,Table probability of dying and surviving ,3,qFx,104,,0.28346868942621073
+11,Table probability of dying and surviving ,3,qFx,105,,0.28346868942621073
+11,Table probability of dying and surviving ,3,qFx,106,,0.0
+11,Table probability of dying and surviving ,3,qFx,107,,0.0
+11,Table probability of dying and surviving ,4,pFx,0,,0.9979636173213213
+11,Table probability of dying and surviving ,4,pFx,1,,0.9997551270290781
+11,Table probability of dying and surviving ,4,pFx,2,,0.9998840041759798
+11,Table probability of dying and surviving ,4,pFx,3,,0.9996671289905914
+11,Table probability of dying and surviving ,4,pFx,4,,0.9997878659320641
+11,Table probability of dying and surviving ,4,pFx,5,,0.999898621249073
+11,Table probability of dying and surviving ,4,pFx,6,,0.9998089871549669
+11,Table probability of dying and surviving ,4,pFx,7,,1.0
+11,Table probability of dying and surviving ,4,pFx,8,,1.0
+11,Table probability of dying and surviving ,4,pFx,9,,0.9999050512723843
+11,Table probability of dying and surviving ,4,pFx,10,,0.9999003140109484
+11,Table probability of dying and surviving ,4,pFx,11,,0.9998936961837931
+11,Table probability of dying and surviving ,4,pFx,12,,0.9997804128247735
+11,Table probability of dying and surviving ,4,pFx,13,,1.0
+11,Table probability of dying and surviving ,4,pFx,14,,0.9998092058198014
+11,Table probability of dying and surviving ,4,pFx,15,,0.9996242896770827
+11,Table probability of dying and surviving ,4,pFx,16,,0.9995079950898782
+11,Table probability of dying and surviving ,4,pFx,17,,0.999896491046568
+11,Table probability of dying and surviving ,4,pFx,18,,0.9996716826294887
+11,Table probability of dying and surviving ,4,pFx,19,,0.999774685969522
+11,Table probability of dying and surviving ,4,pFx,20,,0.9996591683741248
+11,Table probability of dying and surviving ,4,pFx,21,,0.9998831707460877
+11,Table probability of dying and surviving ,4,pFx,22,,1.0
+11,Table probability of dying and surviving ,4,pFx,23,,0.9997598318834722
+11,Table probability of dying and surviving ,4,pFx,24,,0.9998719508292934
+11,Table probability of dying and surviving ,4,pFx,25,,0.9996053929679627
+11,Table probability of dying and surviving ,4,pFx,26,,0.9998701467343728
+11,Table probability of dying and surviving ,4,pFx,27,,0.9997547065689617
+11,Table probability of dying and surviving ,4,pFx,28,,0.999326826009947
+11,Table probability of dying and surviving ,4,pFx,29,,0.999692086628729
+11,Table probability of dying and surviving ,4,pFx,30,,0.9997231067441202
+11,Table probability of dying and surviving ,4,pFx,31,,0.9994043567228577
+11,Table probability of dying and surviving ,4,pFx,32,,0.999357145749174
+11,Table probability of dying and surviving ,4,pFx,33,,0.9993033786419047
+11,Table probability of dying and surviving ,4,pFx,34,,0.9984101752158921
+11,Table probability of dying and surviving ,4,pFx,35,,0.9985387062844093
+11,Table probability of dying and surviving ,4,pFx,36,,0.9989209410442591
+11,Table probability of dying and surviving ,4,pFx,37,,0.9986755943369008
+11,Table probability of dying and surviving ,4,pFx,38,,0.9986603157706114
+11,Table probability of dying and surviving ,4,pFx,39,,0.9987518815174378
+11,Table probability of dying and surviving ,4,pFx,40,,0.9987111449852016
+11,Table probability of dying and surviving ,4,pFx,41,,0.998017604329189
+11,Table probability of dying and surviving ,4,pFx,42,,0.9983841651670415
+11,Table probability of dying and surviving ,4,pFx,43,,0.9982962846895962
+11,Table probability of dying and surviving ,4,pFx,44,,0.9979730832307309
+11,Table probability of dying and surviving ,4,pFx,45,,0.9978223180773325
+11,Table probability of dying and surviving ,4,pFx,46,,0.9979476661905938
+11,Table probability of dying and surviving ,4,pFx,47,,0.9980003083120034
+11,Table probability of dying and surviving ,4,pFx,48,,0.9972031161957327
+11,Table probability of dying and surviving ,4,pFx,49,,0.9964629778060213
+11,Table probability of dying and surviving ,4,pFx,50,,0.9964887414271638
+11,Table probability of dying and surviving ,4,pFx,51,,0.9968022121119842
+11,Table probability of dying and surviving ,4,pFx,52,,0.99618348559482
+11,Table probability of dying and surviving ,4,pFx,53,,0.9958703646436025
+11,Table probability of dying and surviving ,4,pFx,54,,0.9961820678296993
+11,Table probability of dying and surviving ,4,pFx,55,,0.9957356141520489
+11,Table probability of dying and surviving ,4,pFx,56,,0.9950335523560534
+11,Table probability of dying and surviving ,4,pFx,57,,0.9950469144665686
+11,Table probability of dying and surviving ,4,pFx,58,,0.9944578010351868
+11,Table probability of dying and surviving ,4,pFx,59,,0.993877354770712
+11,Table probability of dying and surviving ,4,pFx,60,,0.9929927493665063
+11,Table probability of dying and surviving ,4,pFx,61,,0.9926284601341154
+11,Table probability of dying and surviving ,4,pFx,62,,0.9908667563571464
+11,Table probability of dying and surviving ,4,pFx,63,,0.9922715112594932
+11,Table probability of dying and surviving ,4,pFx,64,,0.9898730020025074
+11,Table probability of dying and surviving ,4,pFx,65,,0.9873483996053083
+11,Table probability of dying and surviving ,4,pFx,66,,0.9887858199572622
+11,Table probability of dying and surviving ,4,pFx,67,,0.985994227998549
+11,Table probability of dying and surviving ,4,pFx,68,,0.9846779862212187
+11,Table probability of dying and surviving ,4,pFx,69,,0.984004053122048
+11,Table probability of dying and surviving ,4,pFx,70,,0.9823268266374383
+11,Table probability of dying and surviving ,4,pFx,71,,0.9799475737088315
+11,Table probability of dying and surviving ,4,pFx,72,,0.9800422153409896
+11,Table probability of dying and surviving ,4,pFx,73,,0.9750954014500787
+11,Table probability of dying and surviving ,4,pFx,74,,0.974591114765492
+11,Table probability of dying and surviving ,4,pFx,75,,0.9729443780615328
+11,Table probability of dying and surviving ,4,pFx,76,,0.9722102011468003
+11,Table probability of dying and surviving ,4,pFx,77,,0.969318423669839
+11,Table probability of dying and surviving ,4,pFx,78,,0.9585230851386065
+11,Table probability of dying and surviving ,4,pFx,79,,0.9560908862953285
+11,Table probability of dying and surviving ,4,pFx,80,,0.9555583903619972
+11,Table probability of dying and surviving ,4,pFx,81,,0.9450190153698764
+11,Table probability of dying and surviving ,4,pFx,82,,0.9402694044656339
+11,Table probability of dying and surviving ,4,pFx,83,,0.9350920170440044
+11,Table probability of dying and surviving ,4,pFx,84,,0.9229783954721098
+11,Table probability of dying and surviving ,4,pFx,85,,0.9133407716173179
+11,Table probability of dying and surviving ,4,pFx,86,,0.8981782218567957
+11,Table probability of dying and surviving ,4,pFx,87,,0.8878871519172433
+11,Table probability of dying and surviving ,4,pFx,88,,0.8637198235883093
+11,Table probability of dying and surviving ,4,pFx,89,,0.8556222028043405
+11,Table probability of dying and surviving ,4,pFx,90,,0.8390113546747237
+11,Table probability of dying and surviving ,4,pFx,91,,0.8217620596136712
+11,Table probability of dying and surviving ,4,pFx,92,,0.8005114484618154
+11,Table probability of dying and surviving ,4,pFx,93,,0.8002669516966697
+11,Table probability of dying and surviving ,4,pFx,94,,0.7452460196912166
+11,Table probability of dying and surviving ,4,pFx,95,,0.7351414805916845
+11,Table probability of dying and surviving ,4,pFx,96,,0.7034381018918172
+11,Table probability of dying and surviving ,4,pFx,97,,0.6670713284390357
+11,Table probability of dying and surviving ,4,pFx,98,,0.683071105705065
+11,Table probability of dying and surviving ,4,pFx,99,,0.688975877402766
+11,Table probability of dying and surviving ,4,pFx,100,,0.5153767239827292
+11,Table probability of dying and surviving ,4,pFx,101,,0.7345401379008186
+11,Table probability of dying and surviving ,4,pFx,102,,0.7267672993071735
+11,Table probability of dying and surviving ,4,pFx,103,,0.7376042638218265
+11,Table probability of dying and surviving ,4,pFx,104,,0.7165313105737893
+11,Table probability of dying and surviving ,4,pFx,105,,0.7165313105737893
+11,Table probability of dying and surviving ,4,pFx,106,,1.0
+11,Table probability of dying and surviving ,4,pFx,107,,1.0
+12,Table number of surviours I_x,1,IMx,0,,100000.0
+12,Table number of surviours I_x,1,IMx,1,,99715.00764183831
+12,Table number of surviours I_x,1,IMx,2,,99715.00764183831
+12,Table number of surviours I_x,1,IMx,3,,99715.00764183831
+12,Table number of surviours I_x,1,IMx,4,,99715.00764183831
+12,Table number of surviours I_x,1,IMx,5,,99695.20130410588
+12,Table number of surviours I_x,1,IMx,6,,99685.8861720123
+12,Table number of surviours I_x,1,IMx,7,,99677.12835201599
+12,Table number of surviours I_x,1,IMx,8,,99668.5830111706
+12,Table number of surviours I_x,1,IMx,9,,99668.5830111706
+12,Table number of surviours I_x,1,IMx,10,,99659.6131526507
+12,Table number of surviours I_x,1,IMx,11,,99650.21662115166
+12,Table number of surviours I_x,1,IMx,12,,99640.32872508702
+12,Table number of surviours I_x,1,IMx,13,,99630.15095913825
+12,Table number of surviours I_x,1,IMx,14,,99620.34387666176
+12,Table number of surviours I_x,1,IMx,15,,99574.39565374299
+12,Table number of surviours I_x,1,IMx,16,,99574.39565374299
+12,Table number of surviours I_x,1,IMx,17,,99527.16146476423
+12,Table number of surviours I_x,1,IMx,18,,99468.13868727155
+12,Table number of surviours I_x,1,IMx,19,,99355.80878539683
+12,Table number of surviours I_x,1,IMx,20,,99261.70700037261
+12,Table number of surviours I_x,1,IMx,21,,99112.73732282773
+12,Table number of surviours I_x,1,IMx,22,,99034.72212824502
+12,Table number of surviours I_x,1,IMx,23,,98934.93345564035
+12,Table number of surviours I_x,1,IMx,24,,98800.70099261578
+12,Table number of surviours I_x,1,IMx,25,,98717.29974258706
+12,Table number of surviours I_x,1,IMx,26,,98571.06997093657
+12,Table number of surviours I_x,1,IMx,27,,98465.2186949026
+12,Table number of surviours I_x,1,IMx,28,,98354.83787726055
+12,Table number of surviours I_x,1,IMx,29,,98201.38226371325
+12,Table number of surviours I_x,1,IMx,30,,98058.55083987094
+12,Table number of surviours I_x,1,IMx,31,,97811.99112475844
+12,Table number of surviours I_x,1,IMx,32,,97579.7965962444
+12,Table number of surviours I_x,1,IMx,33,,97424.89635451272
+12,Table number of surviours I_x,1,IMx,34,,97248.13303786366
+12,Table number of surviours I_x,1,IMx,35,,96941.70054993832
+12,Table number of surviours I_x,1,IMx,36,,96610.52534459656
+12,Table number of surviours I_x,1,IMx,37,,96214.36464329089
+12,Table number of surviours I_x,1,IMx,38,,95886.72995799586
+12,Table number of surviours I_x,1,IMx,39,,95541.14372960871
+12,Table number of surviours I_x,1,IMx,40,,95065.18195998938
+12,Table number of surviours I_x,1,IMx,41,,94480.82305453152
+12,Table number of surviours I_x,1,IMx,42,,93894.50456910943
+12,Table number of surviours I_x,1,IMx,43,,93318.51177960797
+12,Table number of surviours I_x,1,IMx,44,,92775.52536970522
+12,Table number of surviours I_x,1,IMx,45,,92236.96182651265
+12,Table number of surviours I_x,1,IMx,46,,91635.25298601724
+12,Table number of surviours I_x,1,IMx,47,,91065.37924953832
+12,Table number of surviours I_x,1,IMx,48,,90311.51909420402
+12,Table number of surviours I_x,1,IMx,49,,89538.22295425102
+12,Table number of surviours I_x,1,IMx,50,,88706.86857972211
+12,Table number of surviours I_x,1,IMx,51,,87772.79054942173
+12,Table number of surviours I_x,1,IMx,52,,86852.0696592745
+12,Table number of surviours I_x,1,IMx,53,,85894.67128844607
+12,Table number of surviours I_x,1,IMx,54,,84830.10655692063
+12,Table number of surviours I_x,1,IMx,55,,83817.43178769002
+12,Table number of surviours I_x,1,IMx,56,,82434.89334940033
+12,Table number of surviours I_x,1,IMx,57,,81350.19311499843
+12,Table number of surviours I_x,1,IMx,58,,79902.88182466007
+12,Table number of surviours I_x,1,IMx,59,,78502.37773157735
+12,Table number of surviours I_x,1,IMx,60,,77028.22944361212
+12,Table number of surviours I_x,1,IMx,61,,75403.28943966796
+12,Table number of surviours I_x,1,IMx,62,,73638.61962403725
+12,Table number of surviours I_x,1,IMx,63,,71848.32478441633
+12,Table number of surviours I_x,1,IMx,64,,70106.81870788893
+12,Table number of surviours I_x,1,IMx,65,,68226.66181570067
+12,Table number of surviours I_x,1,IMx,66,,66000.39409118431
+12,Table number of surviours I_x,1,IMx,67,,63776.30671520341
+12,Table number of surviours I_x,1,IMx,68,,61488.94237235918
+12,Table number of surviours I_x,1,IMx,69,,59024.63131851635
+12,Table number of surviours I_x,1,IMx,70,,56805.926525109535
+12,Table number of surviours I_x,1,IMx,71,,54547.3574949242
+12,Table number of surviours I_x,1,IMx,72,,51995.82656082796
+12,Table number of surviours I_x,1,IMx,73,,49322.195167698184
+12,Table number of surviours I_x,1,IMx,74,,46700.957765080646
+12,Table number of surviours I_x,1,IMx,75,,44137.92236381322
+12,Table number of surviours I_x,1,IMx,76,,41861.410469998744
+12,Table number of surviours I_x,1,IMx,77,,39449.955006164644
+12,Table number of surviours I_x,1,IMx,78,,36936.797529752526
+12,Table number of surviours I_x,1,IMx,79,,34165.33960529327
+12,Table number of surviours I_x,1,IMx,80,,31416.232983772967
+12,Table number of surviours I_x,1,IMx,81,,28809.112050809483
+12,Table number of surviours I_x,1,IMx,82,,26145.07862330262
+12,Table number of surviours I_x,1,IMx,83,,23888.86144613112
+12,Table number of surviours I_x,1,IMx,84,,21508.34021101618
+12,Table number of surviours I_x,1,IMx,85,,19040.924557056715
+12,Table number of surviours I_x,1,IMx,86,,16715.674621489867
+12,Table number of surviours I_x,1,IMx,87,,14525.69688195996
+12,Table number of surviours I_x,1,IMx,88,,12266.368675719332
+12,Table number of surviours I_x,1,IMx,89,,10383.970565195681
+12,Table number of surviours I_x,1,IMx,90,,8466.508868524841
+12,Table number of surviours I_x,1,IMx,91,,6520.982142966328
+12,Table number of surviours I_x,1,IMx,92,,5081.611211596283
+12,Table number of surviours I_x,1,IMx,93,,3906.459390540917
+12,Table number of surviours I_x,1,IMx,94,,2830.1487688480806
+12,Table number of surviours I_x,1,IMx,95,,2085.128110193291
+12,Table number of surviours I_x,1,IMx,96,,1492.6250509026215
+12,Table number of surviours I_x,1,IMx,97,,1127.4893678989092
+12,Table number of surviours I_x,1,IMx,98,,786.3392233309972
+12,Table number of surviours I_x,1,IMx,99,,494.5361068231296
+12,Table number of surviours I_x,1,IMx,100,,308.9044265717802
+12,Table number of surviours I_x,1,IMx,101,,207.06482944020848
+12,Table number of surviours I_x,1,IMx,102,,167.12569862183628
+12,Table number of surviours I_x,1,IMx,103,,130.1576249580417
+12,Table number of surviours I_x,1,IMx,104,,101.36686024003711
+12,Table number of surviours I_x,1,IMx,105,,101.36686024003711
+12,Table number of surviours I_x,1,IMx,106,,101.36686024003711
+12,Table number of surviours I_x,1,IMx,107,,101.36686024003711
+12,Table number of surviours I_x,2,IFx,0,,100000.0
+12,Table number of surviours I_x,2,IFx,1,,99796.36173213214
+12,Table number of surviours I_x,2,IFx,2,,99771.92430054759
+12,Table number of surviours I_x,2,IFx,3,,99760.35117397427
+12,Table number of surviours I_x,2,IFx,4,,99727.14384518003
+12,Table number of surviours I_x,2,IFx,5,,99705.98832047253
+12,Table number of surviours I_x,2,IFx,6,,99695.88025191666
+12,Table number of surviours I_x,2,IFx,7,,99676.83705819167
+12,Table number of surviours I_x,2,IFx,8,,99676.83705819167
+12,Table number of surviours I_x,2,IFx,9,,99676.83705819167
+12,Table number of surviours I_x,2,IFx,10,,99667.37286934024
+12,Table number of surviours I_x,2,IFx,11,,99657.43742869957
+12,Table number of surviours I_x,2,IFx,12,,99646.8434627875
+12,Table number of surviours I_x,2,IFx,13,,99624.96229391126
+12,Table number of surviours I_x,2,IFx,14,,99624.96229391126
+12,Table number of surviours I_x,2,IFx,15,,99605.95443090308
+12,Table number of surviours I_x,2,IFx,16,,99568.53144559935
+12,Table number of surviours I_x,2,IFx,17,,99519.5432392345
+12,Table number of surviours I_x,2,IFx,18,,99509.24207546777
+12,Table number of surviours I_x,2,IFx,19,,99476.57146276798
+12,Table number of surviours I_x,2,IFx,20,,99454.15799551358
+12,Table number of surviours I_x,2,IFx,21,,99420.26087314392
+12,Table number of surviours I_x,2,IFx,22,,99408.64567824235
+12,Table number of surviours I_x,2,IFx,23,,99408.64567824235
+12,Table number of surviours I_x,2,IFx,24,,99384.77089104323
+12,Table number of surviours I_x,2,IFx,25,,99372.04475354977
+12,Table number of surviours I_x,2,IFx,26,,99332.8318459021
+12,Table number of surviours I_x,2,IFx,27,,99319.9331533029
+12,Table number of surviours I_x,2,IFx,28,,99295.57062612924
+12,Table number of surviours I_x,2,IFx,29,,99228.72743065626
+12,Table number of surviours I_x,2,IFx,30,,99198.17357866616
+12,Table number of surviours I_x,2,IFx,31,,99170.70627340664
+12,Table number of surviours I_x,2,IFx,32,,99111.63590892543
+12,Table number of surviours I_x,2,IFx,33,,99047.92157247505
+12,Table number of surviours I_x,2,IFx,34,,98978.92267483272
+12,Table number of surviours I_x,2,IFx,35,,98821.56353045997
+12,Table number of surviours I_x,2,IFx,36,,98677.15620070806
+12,Table number of surviours I_x,2,IFx,37,,98570.67773158265
+12,Table number of surviours I_x,2,IFx,38,,98440.13016777941
+12,Table number of surviours I_x,2,IFx,39,,98308.25147785468
+12,Table number of surviours I_x,2,IFx,40,,98185.5511321968
+12,Table number of surviours I_x,2,IFx,41,,98059.00419223931
+12,Table number of surviours I_x,2,IFx,42,,97864.61244684458
+12,Table number of surviours I_x,2,IFx,43,,97706.47939713899
+12,Table number of surviours I_x,2,IFx,44,,97540.01537226443
+12,Table number of surviours I_x,2,IFx,45,,97342.30987943162
+12,Table number of surviours I_x,2,IFx,46,,97130.32929089648
+12,Table number of surviours I_x,2,IFx,47,,96930.98543217401
+12,Table number of surviours I_x,2,IFx,48,,96737.15334629598
+12,Table number of surviours I_x,2,IFx,49,,96466.59076883079
+12,Table number of surviours I_x,2,IFx,50,,96125.38629630399
+12,Table number of surviours I_x,2,IFx,51,,95787.8652096039
+12,Table number of surviours I_x,2,IFx,52,,95481.55593441773
+12,Table number of surviours I_x,2,IFx,53,,95117.14920076502
+12,Table number of surviours I_x,2,IFx,54,,94724.3500584258
+12,Table number of surviours I_x,2,IFx,55,,94362.69891502691
+12,Table number of surviours I_x,2,IFx,56,,93960.2999571992
+12,Table number of surviours I_x,2,IFx,57,,93493.65104685225
+12,Table number of surviours I_x,2,IFx,58,,93030.56899638439
+12,Table number of surviours I_x,2,IFx,59,,92514.97507319665
+12,Table number of surviours I_x,2,IFx,60,,91948.53870242705
+12,Table number of surviours I_x,2,IFx,61,,91304.23224635565
+12,Table number of surviours I_x,2,IFx,62,,90631.17945842765
+12,Table number of surviours I_x,2,IFx,63,,89803.42281479464
+12,Table number of surviours I_x,2,IFx,64,,89109.37807271152
+12,Table number of surviours I_x,2,IFx,65,,88206.96757941136
+12,Table number of surviours I_x,2,IFx,66,,87091.00827356912
+12,Table number of surviours I_x,2,IFx,67,,86114.35402668576
+12,Table number of surviours I_x,2,IFx,68,,84908.25601813577
+12,Table number of surviours I_x,2,IFx,69,,83607.2905494936
+12,Table number of surviours I_x,2,IFx,70,,82269.9127712544
+12,Table number of surviours I_x,2,IFx,71,,80815.94234032519
+12,Table number of surviours I_x,2,IFx,72,,79195.38661339448
+12,Table number of surviours I_x,2,IFx,73,,77614.82214137728
+12,Table number of surviours I_x,2,IFx,74,,75681.85615442274
+12,Table number of surviours I_x,2,IFx,75,,73758.86455706047
+12,Table number of surviours I_x,2,IFx,76,,71763.27260299404
+12,Table number of surviours I_x,2,IFx,77,,69768.9856923095
+12,Table number of surviours I_x,2,IFx,78,,67628.363232313
+12,Table number of surviours I_x,2,IFx,79,,64823.34736831096
+12,Table number of surviours I_x,2,IFx,80,,61977.011637998374
+12,Table number of surviours I_x,2,IFx,81,,59222.65348025249
+12,Table number of surviours I_x,2,IFx,82,,55966.5336794996
+12,Table number of surviours I_x,2,IFx,83,,52623.61929282893
+12,Table number of surviours I_x,2,IFx,84,,49207.92630868719
+12,Table number of surviours I_x,2,IFx,85,,45417.85286890192
+12,Table number of surviours I_x,2,IFx,86,,41481.976784484694
+12,Table number of surviours I_x,2,IFx,87,,37258.20814739334
+12,Table number of surviours I_x,2,IFx,88,,33081.084317528905
+12,Table number of surviours I_x,2,IFx,89,,28572.788310846052
+12,Table number of surviours I_x,2,IFx,90,,24447.51207478821
+12,Table number of surviours I_x,2,IFx,91,,20511.74022429472
+12,Table number of surviours I_x,2,IFx,92,,16855.769892977016
+12,Table number of surviours I_x,2,IFx,93,,13493.23677196609
+12,Table number of surviours I_x,2,IFx,94,,10798.191460022716
+12,Table number of surviours I_x,2,IFx,95,,8047.309205445616
+12,Table number of surviours I_x,2,IFx,96,,5915.910804070382
+12,Table number of surviours I_x,2,IFx,97,,4161.477066976564
+12,Table number of surviours I_x,2,IFx,98,,2776.0020353366385
+12,Table number of surviours I_x,2,IFx,99,,1896.2067797169086
+12,Table number of surviours I_x,2,IFx,100,,1306.4407297925306
+12,Table number of surviours I_x,2,IFx,101,,673.3091433980803
+12,Table number of surviours I_x,2,IFx,102,,494.57259104150796
+12,Table number of surviours I_x,2,IFx,103,,359.4391863025879
+12,Table number of surviours I_x,2,IFx,104,,265.12387640143675
+12,Table number of surviours I_x,2,IFx,105,,189.9695586223248
+12,Table number of surviours I_x,2,IFx,106,,136.11913680877868
+12,Table number of surviours I_x,2,IFx,107,,136.11913680877868
+13,Table number of deaths d_x,1,dMx,0,,284.9923581616895
+13,Table number of deaths d_x,1,dMx,1,,0.0
+13,Table number of deaths d_x,1,dMx,2,,0.0
+13,Table number of deaths d_x,1,dMx,3,,0.0
+13,Table number of deaths d_x,1,dMx,4,,19.8063377324288
+13,Table number of deaths d_x,1,dMx,5,,9.315132093586726
+13,Table number of deaths d_x,1,dMx,6,,8.757819996302715
+13,Table number of deaths d_x,1,dMx,7,,8.545340845390456
+13,Table number of deaths d_x,1,dMx,8,,0.0
+13,Table number of deaths d_x,1,dMx,9,,8.969858519907575
+13,Table number of deaths d_x,1,dMx,10,,9.396531499034609
+13,Table number of deaths d_x,1,dMx,11,,9.88789606463979
+13,Table number of deaths d_x,1,dMx,12,,10.177765948770684
+13,Table number of deaths d_x,1,dMx,13,,9.807082476487267
+13,Table number of deaths d_x,1,dMx,14,,45.948222918770625
+13,Table number of deaths d_x,1,dMx,15,,0.0
+13,Table number of deaths d_x,1,dMx,16,,47.234188978763996
+13,Table number of deaths d_x,1,dMx,17,,59.02277749267523
+13,Table number of deaths d_x,1,dMx,18,,112.32990187472024
+13,Table number of deaths d_x,1,dMx,19,,94.10178502422059
+13,Table number of deaths d_x,1,dMx,20,,148.96967754488287
+13,Table number of deaths d_x,1,dMx,21,,78.01519458270923
+13,Table number of deaths d_x,1,dMx,22,,99.78867260467086
+13,Table number of deaths d_x,1,dMx,23,,134.2324630245712
+13,Table number of deaths d_x,1,dMx,24,,83.40125002872082
+13,Table number of deaths d_x,1,dMx,25,,146.2297716504836
+13,Table number of deaths d_x,1,dMx,26,,105.8512760339654
+13,Table number of deaths d_x,1,dMx,27,,110.38081764205708
+13,Table number of deaths d_x,1,dMx,28,,153.4556135472958
+13,Table number of deaths d_x,1,dMx,29,,142.83142384231905
+13,Table number of deaths d_x,1,dMx,30,,246.55971511249663
+13,Table number of deaths d_x,1,dMx,31,,232.19452851403912
+13,Table number of deaths d_x,1,dMx,32,,154.90024173168058
+13,Table number of deaths d_x,1,dMx,33,,176.76331664905592
+13,Table number of deaths d_x,1,dMx,34,,306.43248792533996
+13,Table number of deaths d_x,1,dMx,35,,331.17520534175856
+13,Table number of deaths d_x,1,dMx,36,,396.16070130567823
+13,Table number of deaths d_x,1,dMx,37,,327.6346852950228
+13,Table number of deaths d_x,1,dMx,38,,345.5862283871538
+13,Table number of deaths d_x,1,dMx,39,,475.9617696193309
+13,Table number of deaths d_x,1,dMx,40,,584.3589054578624
+13,Table number of deaths d_x,1,dMx,41,,586.318485422089
+13,Table number of deaths d_x,1,dMx,42,,575.9927895014553
+13,Table number of deaths d_x,1,dMx,43,,542.9864099027473
+13,Table number of deaths d_x,1,dMx,44,,538.5635431925766
+13,Table number of deaths d_x,1,dMx,45,,601.708840495412
+13,Table number of deaths d_x,1,dMx,46,,569.8737364789122
+13,Table number of deaths d_x,1,dMx,47,,753.8601553343033
+13,Table number of deaths d_x,1,dMx,48,,773.2961399530031
+13,Table number of deaths d_x,1,dMx,49,,831.3543745289062
+13,Table number of deaths d_x,1,dMx,50,,934.0780303003849
+13,Table number of deaths d_x,1,dMx,51,,920.7208901472331
+13,Table number of deaths d_x,1,dMx,52,,957.3983708284213
+13,Table number of deaths d_x,1,dMx,53,,1064.5647315254464
+13,Table number of deaths d_x,1,dMx,54,,1012.674769230609
+13,Table number of deaths d_x,1,dMx,55,,1382.5384382896882
+13,Table number of deaths d_x,1,dMx,56,,1084.7002344018983
+13,Table number of deaths d_x,1,dMx,57,,1447.311290338359
+13,Table number of deaths d_x,1,dMx,58,,1400.5040930827236
+13,Table number of deaths d_x,1,dMx,59,,1474.1482879652322
+13,Table number of deaths d_x,1,dMx,60,,1624.9400039441534
+13,Table number of deaths d_x,1,dMx,61,,1764.6698156307102
+13,Table number of deaths d_x,1,dMx,62,,1790.294839620925
+13,Table number of deaths d_x,1,dMx,63,,1741.5060765273956
+13,Table number of deaths d_x,1,dMx,64,,1880.1568921882572
+13,Table number of deaths d_x,1,dMx,65,,2226.267724516365
+13,Table number of deaths d_x,1,dMx,66,,2224.0873759808965
+13,Table number of deaths d_x,1,dMx,67,,2287.36434284423
+13,Table number of deaths d_x,1,dMx,68,,2464.31105384283
+13,Table number of deaths d_x,1,dMx,69,,2218.7047934068178
+13,Table number of deaths d_x,1,dMx,70,,2258.569030185332
+13,Table number of deaths d_x,1,dMx,71,,2551.5309340962413
+13,Table number of deaths d_x,1,dMx,72,,2673.6313931297773
+13,Table number of deaths d_x,1,dMx,73,,2621.2374026175385
+13,Table number of deaths d_x,1,dMx,74,,2563.035401267429
+13,Table number of deaths d_x,1,dMx,75,,2276.5118938144733
+13,Table number of deaths d_x,1,dMx,76,,2411.4554638340996
+13,Table number of deaths d_x,1,dMx,77,,2513.157476412118
+13,Table number of deaths d_x,1,dMx,78,,2771.4579244592533
+13,Table number of deaths d_x,1,dMx,79,,2749.1066215203064
+13,Table number of deaths d_x,1,dMx,80,,2607.120932963484
+13,Table number of deaths d_x,1,dMx,81,,2664.0334275068635
+13,Table number of deaths d_x,1,dMx,82,,2256.2171771715
+13,Table number of deaths d_x,1,dMx,83,,2380.5212351149385
+13,Table number of deaths d_x,1,dMx,84,,2467.415653959466
+13,Table number of deaths d_x,1,dMx,85,,2325.249935566848
+13,Table number of deaths d_x,1,dMx,86,,2189.977739529906
+13,Table number of deaths d_x,1,dMx,87,,2259.328206240629
+13,Table number of deaths d_x,1,dMx,88,,1882.3981105236508
+13,Table number of deaths d_x,1,dMx,89,,1917.46169667084
+13,Table number of deaths d_x,1,dMx,90,,1945.5267255585131
+13,Table number of deaths d_x,1,dMx,91,,1439.3709313700447
+13,Table number of deaths d_x,1,dMx,92,,1175.1518210553663
+13,Table number of deaths d_x,1,dMx,93,,1076.3106216928363
+13,Table number of deaths d_x,1,dMx,94,,745.0206586547897
+13,Table number of deaths d_x,1,dMx,95,,592.5030592906694
+13,Table number of deaths d_x,1,dMx,96,,365.1356830037123
+13,Table number of deaths d_x,1,dMx,97,,341.150144567912
+13,Table number of deaths d_x,1,dMx,98,,291.8031165078676
+13,Table number of deaths d_x,1,dMx,99,,185.6316802513494
+13,Table number of deaths d_x,1,dMx,100,,101.83959713157174
+13,Table number of deaths d_x,1,dMx,101,,39.939130818372206
+13,Table number of deaths d_x,1,dMx,102,,36.96807366379457
+13,Table number of deaths d_x,1,dMx,103,,28.790764718004596
+13,Table number of deaths d_x,1,dMx,104,,0.0
+13,Table number of deaths d_x,1,dMx,105,,0.0
+13,Table number of deaths d_x,1,dMx,106,,0.0
+13,Table number of deaths d_x,1,dMx,107,,101.36686024003711
+13,Table number of deaths d_x,2,dFx,0,,203.63826786786376
+13,Table number of deaths d_x,2,dFx,1,,24.437431584548904
+13,Table number of deaths d_x,2,dFx,2,,11.573126573319314
+13,Table number of deaths d_x,2,dFx,3,,33.207328794233035
+13,Table number of deaths d_x,2,dFx,4,,21.155524707501172
+13,Table number of deaths d_x,2,dFx,5,,10.108068555869977
+13,Table number of deaths d_x,2,dFx,6,,19.043193724995945
+13,Table number of deaths d_x,2,dFx,7,,0.0
+13,Table number of deaths d_x,2,dFx,8,,0.0
+13,Table number of deaths d_x,2,dFx,9,,9.464188851430663
+13,Table number of deaths d_x,2,dFx,10,,9.935440640663728
+13,Table number of deaths d_x,2,dFx,11,,10.593965912077692
+13,Table number of deaths d_x,2,dFx,12,,21.88116887623619
+13,Table number of deaths d_x,2,dFx,13,,0.0
+13,Table number of deaths d_x,2,dFx,14,,19.00786300818436
+13,Table number of deaths d_x,2,dFx,15,,37.422985303725
+13,Table number of deaths d_x,2,dFx,16,,48.988206364854705
+13,Table number of deaths d_x,2,dFx,17,,10.301163766722311
+13,Table number of deaths d_x,2,dFx,18,,32.67061269978876
+13,Table number of deaths d_x,2,dFx,19,,22.41346725440235
+13,Table number of deaths d_x,2,dFx,20,,33.897122369657154
+13,Table number of deaths d_x,2,dFx,21,,11.615194901576615
+13,Table number of deaths d_x,2,dFx,22,,0.0
+13,Table number of deaths d_x,2,dFx,23,,23.874787199121783
+13,Table number of deaths d_x,2,dFx,24,,12.726137493460556
+13,Table number of deaths d_x,2,dFx,25,,39.21290764767036
+13,Table number of deaths d_x,2,dFx,26,,12.898692599192145
+13,Table number of deaths d_x,2,dFx,27,,24.36252717366733
+13,Table number of deaths d_x,2,dFx,28,,66.84319547297491
+13,Table number of deaths d_x,2,dFx,29,,30.553851990101975
+13,Table number of deaths d_x,2,dFx,30,,27.46730525951716
+13,Table number of deaths d_x,2,dFx,31,,59.07036448121653
+13,Table number of deaths d_x,2,dFx,32,,63.714336450371775
+13,Table number of deaths d_x,2,dFx,33,,68.99889764233376
+13,Table number of deaths d_x,2,dFx,34,,157.35914437274914
+13,Table number of deaths d_x,2,dFx,35,,144.40732975190622
+13,Table number of deaths d_x,2,dFx,36,,106.47846912541718
+13,Table number of deaths d_x,2,dFx,37,,130.5475638032367
+13,Table number of deaths d_x,2,dFx,38,,131.87868992473523
+13,Table number of deaths d_x,2,dFx,39,,122.70034565788228
+13,Table number of deaths d_x,2,dFx,40,,126.54693995747948
+13,Table number of deaths d_x,2,dFx,41,,194.39174539473606
+13,Table number of deaths d_x,2,dFx,42,,158.13304970558966
+13,Table number of deaths d_x,2,dFx,43,,166.46402487455634
+13,Table number of deaths d_x,2,dFx,44,,197.70549283281434
+13,Table number of deaths d_x,2,dFx,45,,211.98058853513794
+13,Table number of deaths d_x,2,dFx,46,,199.3438587224664
+13,Table number of deaths d_x,2,dFx,47,,193.8320858780353
+13,Table number of deaths d_x,2,dFx,48,,270.5625774651853
+13,Table number of deaths d_x,2,dFx,49,,341.20447252680606
+13,Table number of deaths d_x,2,dFx,50,,337.521086700086
+13,Table number of deaths d_x,2,dFx,51,,306.30927518616954
+13,Table number of deaths d_x,2,dFx,52,,364.40673365270777
+13,Table number of deaths d_x,2,dFx,53,,392.7991423392232
+13,Table number of deaths d_x,2,dFx,54,,361.6511433988926
+13,Table number of deaths d_x,2,dFx,55,,402.39895782771055
+13,Table number of deaths d_x,2,dFx,56,,466.6489103469503
+13,Table number of deaths d_x,2,dFx,57,,463.0820504678559
+13,Table number of deaths d_x,2,dFx,58,,515.5939231877419
+13,Table number of deaths d_x,2,dFx,59,,566.436370769603
+13,Table number of deaths d_x,2,dFx,60,,644.3064560713974
+13,Table number of deaths d_x,2,dFx,61,,673.052787927998
+13,Table number of deaths d_x,2,dFx,62,,827.7566436330089
+13,Table number of deaths d_x,2,dFx,63,,694.0447420831188
+13,Table number of deaths d_x,2,dFx,64,,902.4104933001654
+13,Table number of deaths d_x,2,dFx,65,,1115.9593058422324
+13,Table number of deaths d_x,2,dFx,66,,976.654246883365
+13,Table number of deaths d_x,2,dFx,67,,1206.0980085499905
+13,Table number of deaths d_x,2,dFx,68,,1300.965468642171
+13,Table number of deaths d_x,2,dFx,69,,1337.377778239199
+13,Table number of deaths d_x,2,dFx,70,,1453.9704309292138
+13,Table number of deaths d_x,2,dFx,71,,1620.5557269307028
+13,Table number of deaths d_x,2,dFx,72,,1580.5644720171986
+13,Table number of deaths d_x,2,dFx,73,,1932.965986954543
+13,Table number of deaths d_x,2,dFx,74,,1922.99159736227
+13,Table number of deaths d_x,2,dFx,75,,1995.5919540664327
+13,Table number of deaths d_x,2,dFx,76,,1994.286910684532
+13,Table number of deaths d_x,2,dFx,77,,2140.622459996506
+13,Table number of deaths d_x,2,dFx,78,,2805.015864002038
+13,Table number of deaths d_x,2,dFx,79,,2846.3357303125886
+13,Table number of deaths d_x,2,dFx,80,,2754.3581577458826
+13,Table number of deaths d_x,2,dFx,81,,3256.1198007528947
+13,Table number of deaths d_x,2,dFx,82,,3342.9143866706654
+13,Table number of deaths d_x,2,dFx,83,,3415.692984141744
+13,Table number of deaths d_x,2,dFx,84,,3790.073439785265
+13,Table number of deaths d_x,2,dFx,85,,3935.8760844172284
+13,Table number of deaths d_x,2,dFx,86,,4223.768637091351
+13,Table number of deaths d_x,2,dFx,87,,4177.123829864438
+13,Table number of deaths d_x,2,dFx,88,,4508.296006682853
+13,Table number of deaths d_x,2,dFx,89,,4125.276236057842
+13,Table number of deaths d_x,2,dFx,90,,3935.771850493489
+13,Table number of deaths d_x,2,dFx,91,,3655.970331317705
+13,Table number of deaths d_x,2,dFx,92,,3362.5331210109252
+13,Table number of deaths d_x,2,dFx,93,,2695.045311943375
+13,Table number of deaths d_x,2,dFx,94,,2750.8822545771
+13,Table number of deaths d_x,2,dFx,95,,2131.3984013752333
+13,Table number of deaths d_x,2,dFx,96,,1754.4337370938183
+13,Table number of deaths d_x,2,dFx,97,,1385.4750316399254
+13,Table number of deaths d_x,2,dFx,98,,879.7952556197299
+13,Table number of deaths d_x,2,dFx,99,,589.766049924378
+13,Table number of deaths d_x,2,dFx,100,,633.1315863944503
+13,Table number of deaths d_x,2,dFx,101,,178.73655235657236
+13,Table number of deaths d_x,2,dFx,102,,135.13340473892004
+13,Table number of deaths d_x,2,dFx,103,,94.31530990115118
+13,Table number of deaths d_x,2,dFx,104,,75.15431777911195
+13,Table number of deaths d_x,2,dFx,105,,53.85042181354612
+13,Table number of deaths d_x,2,dFx,106,,0.0
+13,Table number of deaths d_x,2,dFx,107,,136.11913680877868
+14,Life expectancy  e_x,1,"e0,Mx",0,,70.05291290590677
+14,Life expectancy  e_x,1,"e0,Mx",1,,69.25284314791148
+14,Life expectancy  e_x,1,"e0,Mx",2,,68.25284314791148
+14,Life expectancy  e_x,1,"e0,Mx",3,,67.25284314791148
+14,Life expectancy  e_x,1,"e0,Mx",4,,66.25284314791148
+14,Life expectancy  e_x,1,"e0,Mx",5,,65.26598566165546
+14,Life expectancy  e_x,1,"e0,Mx",6,,64.27207508702708
+14,Life expectancy  e_x,1,"e0,Mx",7,,63.27771336625616
+14,Life expectancy  e_x,1,"e0,Mx",8,,62.28313006907501
+14,Life expectancy  e_x,1,"e0,Mx",9,,61.28313006907501
+14,Life expectancy  e_x,1,"e0,Mx",10,,60.288636853650665
+14,Life expectancy  e_x,1,"e0,Mx",11,,59.294312349813694
+14,Life expectancy  e_x,1,"e0,Mx",12,,58.30018654970466
+14,Life expectancy  e_x,1,"e0,Mx",13,,57.30613201772991
+14,Life expectancy  e_x,1,"e0,Mx",14,,56.3117636511195
+14,Life expectancy  e_x,1,"e0,Mx",15,,55.33770235383461
+14,Life expectancy  e_x,1,"e0,Mx",16,,54.33770235383461
+14,Life expectancy  e_x,1,"e0,Mx",17,,53.36344280342698
+14,Life expectancy  e_x,1,"e0,Mx",18,,52.39504846504456
+14,Life expectancy  e_x,1,"e0,Mx",19,,51.454172312300436
+14,Life expectancy  e_x,1,"e0,Mx",20,,50.50285694033137
+14,Life expectancy  e_x,1,"e0,Mx",21,,49.57861407860196
+14,Life expectancy  e_x,1,"e0,Mx",22,,48.61759115272376
+14,Life expectancy  e_x,1,"e0,Mx",23,,47.66652741669039
+14,Life expectancy  e_x,1,"e0,Mx",24,,46.73115218218821
+14,Life expectancy  e_x,1,"e0,Mx",25,,45.770548482455894
+14,Life expectancy  e_x,1,"e0,Mx",26,,44.838300550864105
+14,Life expectancy  e_x,1,"e0,Mx",27,,43.88639475370718
+14,Life expectancy  e_x,1,"e0,Mx",28,,42.93553497048577
+14,Life expectancy  e_x,1,"e0,Mx",29,,42.002472452922326
+14,Life expectancy  e_x,1,"e0,Mx",30,,41.063507311705195
+14,Life expectancy  e_x,1,"e0,Mx",31,,40.166766130758376
+14,Life expectancy  e_x,1,"e0,Mx",32,,39.26210639785595
+14,Life expectancy  e_x,1,"e0,Mx",33,,38.324371999101
+14,Life expectancy  e_x,1,"e0,Mx",34,,37.39385062619976
+14,Life expectancy  e_x,1,"e0,Mx",35,,36.51173640050403
+14,Life expectancy  e_x,1,"e0,Mx",36,,35.63655369381938
+14,Life expectancy  e_x,1,"e0,Mx",37,,34.782874735230656
+14,Life expectancy  e_x,1,"e0,Mx",38,,33.90138240312153
+14,Life expectancy  e_x,1,"e0,Mx",39,,33.02364692501197
+14,Life expectancy  e_x,1,"e0,Mx",40,,32.18848537511188
+14,Life expectancy  e_x,1,"e0,Mx",41,,31.386950964057675
+14,Life expectancy  e_x,1,"e0,Mx",42,,30.582320413919565
+14,Life expectancy  e_x,1,"e0,Mx",43,,29.770467400309112
+14,Life expectancy  e_x,1,"e0,Mx",44,,28.944119454658903
+14,Life expectancy  e_x,1,"e0,Mx",45,,28.112537742362147
+14,Life expectancy  e_x,1,"e0,Mx",46,,27.296477776956287
+14,Life expectancy  e_x,1,"e0,Mx",47,,26.46666933095345
+14,Life expectancy  e_x,1,"e0,Mx",48,,25.686760650829793
+14,Life expectancy  e_x,1,"e0,Mx",49,,24.907740502700403
+14,Life expectancy  e_x,1,"e0,Mx",50,,24.140236857484506
+14,Life expectancy  e_x,1,"e0,Mx",51,,23.39607305627951
+14,Life expectancy  e_x,1,"e0,Mx",52,,22.643035289942553
+14,Life expectancy  e_x,1,"e0,Mx",53,,21.894304256181925
+14,Life expectancy  e_x,1,"e0,Mx",54,,21.167809130818597
+14,Life expectancy  e_x,1,"e0,Mx",55,,20.42234853025746
+14,Life expectancy  e_x,1,"e0,Mx",56,,19.76318026858839
+14,Life expectancy  e_x,1,"e0,Mx",57,,19.025363496798725
+14,Life expectancy  e_x,1,"e0,Mx",58,,18.368165804264695
+14,Life expectancy  e_x,1,"e0,Mx",59,,17.69407492601726
+14,Life expectancy  e_x,1,"e0,Mx",60,,17.030786228066685
+14,Life expectancy  e_x,1,"e0,Mx",61,,16.39564447290791
+14,Life expectancy  e_x,1,"e0,Mx",62,,15.786151954911327
+14,Life expectancy  e_x,1,"e0,Mx",63,,15.177014747922176
+14,Life expectancy  e_x,1,"e0,Mx",64,,14.551539127766056
+14,Life expectancy  e_x,1,"e0,Mx",65,,13.94978755690941
+14,Life expectancy  e_x,1,"e0,Mx",66,,13.416956510275922
+14,Life expectancy  e_x,1,"e0,Mx",67,,12.881362123997837
+14,Life expectancy  e_x,1,"e0,Mx",68,,12.356823741118685
+14,Life expectancy  e_x,1,"e0,Mx",69,,11.868552921894892
+14,Life expectancy  e_x,1,"e0,Mx",70,,11.32820469375233
+14,Life expectancy  e_x,1,"e0,Mx",71,,10.79311585628207
+14,Life expectancy  e_x,1,"e0,Mx",72,,10.317846737466551
+14,Life expectancy  e_x,1,"e0,Mx",73,,9.871730353444995
+14,Life expectancy  e_x,1,"e0,Mx",74,,9.420199299619272
+14,Life expectancy  e_x,1,"e0,Mx",75,,8.961411922970496
+14,Life expectancy  e_x,1,"e0,Mx",76,,8.443314214654848
+14,Life expectancy  e_x,1,"e0,Mx",77,,7.953315573243727
+14,Life expectancy  e_x,1,"e0,Mx",78,,7.487650438945698
+14,Life expectancy  e_x,1,"e0,Mx",79,,7.086929198902141
+14,Life expectancy  e_x,1,"e0,Mx",80,,6.698326922324826
+14,Life expectancy  e_x,1,"e0,Mx",81,,6.2954517560021
+14,Life expectancy  e_x,1,"e0,Mx",82,,5.926732725330882
+14,Life expectancy  e_x,1,"e0,Mx",83,,5.477046707071856
+14,Life expectancy  e_x,1,"e0,Mx",84,,5.072172771789457
+14,Life expectancy  e_x,1,"e0,Mx",85,,4.716491113293393
+14,Life expectancy  e_x,1,"e0,Mx",86,,4.358672533236205
+14,Life expectancy  e_x,1,"e0,Mx",87,,4.000734537112765
+14,Life expectancy  e_x,1,"e0,Mx",88,,3.719206303104996
+14,Life expectancy  e_x,1,"e0,Mx",89,,3.3752932077996984
+14,Life expectancy  e_x,1,"e0,Mx",90,,3.117068757657042
+14,Life expectancy  e_x,1,"e0,Mx",91,,3.017207382818081
+14,Life expectancy  e_x,1,"e0,Mx",92,,2.843508989289746
+14,Life expectancy  e_x,1,"e0,Mx",93,,2.668818883116439
+14,Life expectancy  e_x,1,"e0,Mx",94,,2.6457452834302617
+14,Life expectancy  e_x,1,"e0,Mx",95,,2.5553454267292364
+14,Life expectancy  e_x,1,"e0,Mx",96,,2.5300039158606356
+14,Life expectancy  e_x,1,"e0,Mx",97,,2.316956914958914
+14,Life expectancy  e_x,1,"e0,Mx",98,,2.2787748551034395
+14,Life expectancy  e_x,1,"e0,Mx",99,,2.5643701516174415
+14,Life expectancy  e_x,1,"e0,Mx",100,,3.0452980136198238
+14,Life expectancy  e_x,1,"e0,Mx",101,,3.4938683186318276
+14,Life expectancy  e_x,1,"e0,Mx",102,,3.3049234219219388
+14,Life expectancy  e_x,1,"e0,Mx",103,,3.2152031322856196
+14,Life expectancy  e_x,1,"e0,Mx",104,,3.1
+14,Life expectancy  e_x,1,"e0,Mx",105,,2.1
+14,Life expectancy  e_x,1,"e0,Mx",106,,1.0999999999999999
+14,Life expectancy  e_x,1,"e0,Mx",107,,0.09999999999999998
+14,Life expectancy  e_x,2,"e0,Fx",0,,80.07221327509293
+14,Life expectancy  e_x,2,"e0,Fx",1,,79.23539961481754
+14,Life expectancy  e_x,2,"e0,Fx",2,,78.25478248156648
+14,Life expectancy  e_x,2,"e0,Fx",3,,77.26384916165858
+14,Life expectancy  e_x,2,"e0,Fx",4,,76.28954332286024
+14,Life expectancy  e_x,2,"e0,Fx",5,,75.30570914994216
+14,Life expectancy  e_x,2,"e0,Fx",6,,74.31333418381477
+14,Life expectancy  e_x,2,"e0,Fx",7,,73.32751259217473
+14,Life expectancy  e_x,2,"e0,Fx",8,,72.32751259217473
+14,Life expectancy  e_x,2,"e0,Fx",9,,71.32751259217471
+14,Life expectancy  e_x,2,"e0,Fx",10,,70.33427619606216
+14,Life expectancy  e_x,2,"e0,Fx",11,,69.3412782673585
+14,Life expectancy  e_x,2,"e0,Fx",12,,68.34863966202172
+14,Life expectancy  e_x,2,"e0,Fx",13,,67.36362947958985
+14,Life expectancy  e_x,2,"e0,Fx",14,,66.36362947958986
+14,Life expectancy  e_x,2,"e0,Fx",15,,65.37627460707013
+14,Life expectancy  e_x,2,"e0,Fx",16,,64.40080879502928
+14,Life expectancy  e_x,2,"e0,Fx",17,,63.43246068156483
+14,Life expectancy  e_x,2,"e0,Fx",18,,62.439016836909026
+14,Life expectancy  e_x,2,"e0,Fx",19,,61.45949054086982
+14,Life expectancy  e_x,2,"e0,Fx",20,,60.47331881069487
+14,Life expectancy  e_x,2,"e0,Fx",21,,59.49390296283464
+14,Life expectancy  e_x,2,"e0,Fx",22,,58.500842718971256
+14,Life expectancy  e_x,2,"e0,Fx",23,,57.50084271897125
+14,Life expectancy  e_x,2,"e0,Fx",24,,56.51463188297172
+14,Life expectancy  e_x,2,"e0,Fx",25,,55.52185665492611
+14,Life expectancy  e_x,2,"e0,Fx",26,,54.54373514269583
+14,Life expectancy  e_x,2,"e0,Fx",27,,53.550805757639495
+14,Life expectancy  e_x,2,"e0,Fx",28,,52.56392010603907
+14,Life expectancy  e_x,2,"e0,Fx",29,,51.599261243204985
+14,Life expectancy  e_x,2,"e0,Fx",30,,50.61512343853438
+14,Life expectancy  e_x,2,"e0,Fx",31,,49.629114609595355
+14,Life expectancy  e_x,2,"e0,Fx",32,,48.65863387668836
+14,Life expectancy  e_x,2,"e0,Fx",33,,47.68987008121715
+14,Life expectancy  e_x,2,"e0,Fx",34,,46.723045311718835
+14,Life expectancy  e_x,2,"e0,Fx",35,,45.79728581405659
+14,Life expectancy  e_x,2,"e0,Fx",36,,44.86416069447871
+14,Life expectancy  e_x,2,"e0,Fx",37,,43.912516041242306
+14,Life expectancy  e_x,2,"e0,Fx",38,,42.9706185368762
+14,Life expectancy  e_x,2,"e0,Fx",39,,42.02812867385773
+14,Life expectancy  e_x,2,"e0,Fx",40,,41.08052534344656
+14,Life expectancy  e_x,2,"e0,Fx",41,,40.13341146158311
+14,Life expectancy  e_x,2,"e0,Fx",42,,39.21293116266351
+14,Life expectancy  e_x,2,"e0,Fx",43,,38.27623348535326
+14,Life expectancy  e_x,2,"e0,Fx",44,,37.34138592003628
+14,Life expectancy  e_x,2,"e0,Fx",45,,36.417024422617715
+14,Life expectancy  e_x,2,"e0,Fx",46,,35.496283952232766
+14,Life expectancy  e_x,2,"e0,Fx",47,,34.569078340900276
+14,Life expectancy  e_x,2,"e0,Fx",48,,33.63814398033659
+14,Life expectancy  e_x,2,"e0,Fx",49,,32.7322093620029
+14,Life expectancy  e_x,2,"e0,Fx",50,,31.848039905959574
+14,Life expectancy  e_x,2,"e0,Fx",51,,30.959908282044676
+14,Life expectancy  e_x,2,"e0,Fx",52,,30.058908304045545
+14,Life expectancy  e_x,2,"e0,Fx",53,,29.173684955896572
+14,Life expectancy  e_x,2,"e0,Fx",54,,28.294246548647255
+14,Life expectancy  e_x,2,"e0,Fx",55,,27.402302821081452
+14,Life expectancy  e_x,2,"e0,Fx",56,,26.519228993161622
+14,Life expectancy  e_x,2,"e0,Fx",57,,25.651093609462542
+14,Life expectancy  e_x,2,"e0,Fx",58,,24.778280328279948
+14,Life expectancy  e_x,2,"e0,Fx",59,,23.915814509766975
+14,Life expectancy  e_x,2,"e0,Fx",60,,23.06252857100391
+14,Life expectancy  e_x,2,"e0,Fx",61,,22.22456821628675
+14,Life expectancy  e_x,2,"e0,Fx",62,,21.388871521271383
+14,Life expectancy  e_x,2,"e0,Fx",63,,20.58510017586871
+14,Life expectancy  e_x,2,"e0,Fx",64,,19.744652137464787
+14,Life expectancy  e_x,2,"e0,Fx",65,,18.945628780382705
+14,Life expectancy  e_x,2,"e0,Fx",66,,18.187111285050168
+14,Life expectancy  e_x,2,"e0,Fx",67,,17.39224380041366
+14,Life expectancy  e_x,2,"e0,Fx",68,,16.637875283017483
+14,Life expectancy  e_x,2,"e0,Fx",69,,15.89521174885093
+14,Life expectancy  e_x,2,"e0,Fx",70,,15.151978341690649
+14,Life expectancy  e_x,2,"e0,Fx",71,,14.422780497825192
+14,Life expectancy  e_x,2,"e0,Fx",72,,13.715864034049716
+14,Life expectancy  e_x,2,"e0,Fx",73,,12.993140337135682
+14,Life expectancy  e_x,2,"e0,Fx",74,,12.322439894560166
+14,Life expectancy  e_x,2,"e0,Fx",75,,11.641095141731467
+14,Life expectancy  e_x,2,"e0,Fx",76,,10.962029733627345
+14,Life expectancy  e_x,2,"e0,Fx",77,,10.272511583209786
+14,Life expectancy  e_x,2,"e0,Fx",78,,9.594499366572094
+14,Life expectancy  e_x,2,"e0,Fx",79,,9.005342410401258
+14,Life expectancy  e_x,2,"e0,Fx",80,,8.414326219453653
+14,Life expectancy  e_x,2,"e0,Fx",81,,7.801013253940359
+14,Life expectancy  e_x,2,"e0,Fx",82,,7.249056398538409
+14,Life expectancy  e_x,2,"e0,Fx",83,,6.703200066475948
+14,Life expectancy  e_x,2,"e0,Fx",84,,6.161551105258991
+14,Life expectancy  e_x,2,"e0,Fx",85,,5.66738135474825
+14,Life expectancy  e_x,2,"e0,Fx",86,,5.195623372741468
+14,Life expectancy  e_x,2,"e0,Fx",87,,4.7732876045550645
+14,Life expectancy  e_x,2,"e0,Fx",88,,4.36338014292006
+14,Life expectancy  e_x,2,"e0,Fx",89,,4.036068417658772
+14,Life expectancy  e_x,2,"e0,Fx",90,,3.7002410932747303
+14,Life expectancy  e_x,2,"e0,Fx",91,,3.3910516922271063
+14,Life expectancy  e_x,2,"e0,Fx",92,,3.1048717919324536
+14,Life expectancy  e_x,2,"e0,Fx",93,,2.853689966216375
+14,Life expectancy  e_x,2,"e0,Fx",94,,2.5409642437166684
+14,Life expectancy  e_x,2,"e0,Fx",95,,2.3753804505095535
+14,Life expectancy  e_x,2,"e0,Fx",96,,2.195159925784891
+14,Life expectancy  e_x,2,"e0,Fx",97,,2.0784566973983853
+14,Life expectancy  e_x,2,"e0,Fx",98,,2.065884775812544
+14,Life expectancy  e_x,2,"e0,Fx",99,,1.9780089794361317
+14,Life expectancy  e_x,2,"e0,Fx",100,,1.825797870479394
+14,Life expectancy  e_x,2,"e0,Fx",101,,2.4486143051684026
+14,Life expectancy  e_x,2,"e0,Fx",102,,2.297394102765184
+14,Life expectancy  e_x,2,"e0,Fx",103,,2.1235181258980114
+14,Life expectancy  e_x,2,"e0,Fx",104,,1.8433655486389733
+14,Life expectancy  e_x,2,"e0,Fx",105,,1.5330626211475786
+14,Life expectancy  e_x,2,"e0,Fx",106,,1.0999999999999999
+14,Life expectancy  e_x,2,"e0,Fx",107,,0.09999999999999996
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,0,,-7708.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,1,,-8632.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,2,,-9176.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,3,,-9537.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,4,,-10068.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,5,,-10702.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,6,,-11382.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,7,,-11664.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,8,,-11591.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,9,,-11111.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,10,,-10605.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,11,,-10077.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,12,,-9789.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,13,,-10158.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,14,,-10838.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,15,,-11068.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,16,,-10538.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,17,,-10114.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,18,,-9735.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,19,,-9498.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,20,,-9321.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,21,,-8889.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,22,,-8927.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,23,,-8838.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,24,,-8289.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,25,,-8095.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,26,,-8376.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,27,,-8915.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,28,,-9606.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,29,,-10305.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,30,,-11519.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,31,,-12622.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,32,,-13218.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,33,,-13766.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,34,,-14258.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,35,,-14611.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,36,,-14602.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,37,,-14365.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,38,,-14125.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,39,,-14216.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,40,,-13785.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,41,,-13012.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,42,,-12676.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,43,,-12338.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,44,,-12023.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,45,,-12070.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,46,,-12343.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,47,,-12511.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,48,,-12559.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,49,,-12542.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,50,,-12658.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,51,,-12802.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,52,,-12540.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,53,,-12188.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,54,,-11990.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,55,,-11844.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,56,,-11626.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,57,,-11475.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,58,,-11536.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,59,,-11763.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,60,,-11960.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,61,,-12161.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,62,,-12026.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,63,,-11615.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,64,,-11403.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,65,,-11032.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,66,,-10152.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,67,,-9500.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,68,,-8997.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,69,,-8221.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,70,,-7665.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,71,,-7389.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,72,,-7009.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,73,,-6812.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,74,,-6431.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,75,,-5778.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,76,,-4921.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,77,,-4117.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,78,,-3833.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,79,,-3838.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,80,,-3763.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,81,,-3772.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,82,,-3579.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,83,,-3248.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,84,,-2897.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,85,,-2503.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,86,,-2058.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,87,,-1603.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,88,,-1212.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,89,,-965.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,90,,-777.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,91,,-621.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,92,,-490.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,93,,-347.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,94,,-245.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,95,,-173.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,96,,-110.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,97,,-55.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,98,,-34.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,99,,-25.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,100,,-12.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,101,,-14.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,102,,-8.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,103,,-4.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,104,,-2.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,105,,-1.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,106,,-0.46875
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,1,M-2023,107,,-0.234375
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,0,,8276.048966604607
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,1,,7355.377399314105
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,2,,8165.447449380963
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,3,,8617.81746223663
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,4,,9008.979631252554
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,5,,9425.939873540017
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,6,,9861.704363459134
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,7,,10469.299984716954
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,8,,10768.5
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,9,,10761.08034561406
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,10,,10530.455146479555
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,11,,10029.940305357675
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,12,,9404.541023423828
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,13,,9106.799982430357
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,14,,9598.851452425703
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,15,,10477.75584539278
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,16,,10639.386685379903
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,17,,10158.553462283537
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,18,,9657.54548644709
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,19,,9133.847399351544
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,20,,8872.577497341383
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,21,,8799.274650374611
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,22,,8558.899995326452
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,23,,8548.151906343319
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,24,,8325.340422556523
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,25,,7806.1266927121715
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,26,,7599.811674495316
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,27,,7698.700023023818
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,28,,8147.360855697888
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,29,,8906.930847356773
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,30,,9738.772417725977
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,31,,10826.892784348789
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,32,,11741.002922396607
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,33,,12431.90060968669
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,34,,12895.621708834415
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,35,,13179.043230085621
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,36,,13661.218798397365
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,37,,13875.440573728723
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,38,,13563.82518490958
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,39,,13410.118419390301
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,40,,13594.51161846428
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,41,,13156.284303745668
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,42,,12577.680267768621
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,43,,12346.538145366276
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,44,,12290.936156552265
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,45,,12294.853796970623
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,46,,12359.42629727059
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,47,,12630.126157321978
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,48,,12953.708616029926
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,49,,13164.754395549706
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,50,,13217.890627370667
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,51,,13318.8509708634
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,52,,13685.923062209782
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,53,,13803.696686310177
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,54,,13480.41044698229
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,55,,13276.242362408104
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,56,,13272.697539087138
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,57,,13390.328265850347
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,58,,13219.119647223319
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,59,,13413.162141596149
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,60,,14067.995363037311
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,61,,14540.062348940188
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,62,,15001.930114052664
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,63,,15246.555800305205
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,64,,15186.37670608581
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,65,,14845.157230350553
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,66,,14442.553610060806
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,67,,13992.794061474731
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,68,,13684.93769595949
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,69,,13383.876523435087
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,70,,12612.313978079734
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,71,,12148.466736653492
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,72,,12240.606889691922
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,73,,11856.456236969709
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,74,,12018.806450919488
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,75,,11796.561198373258
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,76,,10705.348960229554
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,77,,9598.703885765146
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,78,,8530.180182656124
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,79,,8285.282236707479
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,80,,8534.109316533797
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,81,,8845.246561665757
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,82,,9116.522881310215
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,83,,8856.760377026523
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,84,,8263.390448611879
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,85,,7586.580306009536
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,86,,6690.631969067364
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,87,,5662.61339947518
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,88,,4517.450138389828
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,89,,3537.1032738751223
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,90,,2923.0397133909005
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,91,,2501.4057259784067
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,92,,2020.85652932654
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,93,,1575.3841556176446
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,94,,1137.3303101413692
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,95,,846.552183311471
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,96,,607.1213886321932
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,97,,406.91540684177505
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,98,,252.2314396769573
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,99,,160.68296954981682
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,100,,82.54121969931657
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,101,,60.871149875893586
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,102,,68.41212667997115
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,103,,34.59985714250624
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,104,,16.54367263190603
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,105,,8.598375726885472
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,106,,5.77166573228639
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,2,M-2023,107,,0.0
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,0,,-7560.78565794695
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,1,,-7797.902839490336
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,2,,-8071.520735346063
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,3,,-8364.487865146471
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,4,,-8659.308211335821
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,5,,-7704.118876320397
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,6,,-8629.296542578357
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,7,,-9171.80653688812
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,8,,-9533.059596038105
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,9,,-10064.296668883258
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,10,,-10698.171525698895
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,11,,-11377.810840066952
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,12,,-11659.521521890178
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,13,,-11585.504061337644
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,14,,-11101.91149575272
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,15,,-10597.330654136184
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,16,,-10066.432228449748
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,17,,-9774.061033149494
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,18,,-10132.5704921432
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,19,,-10804.491618576698
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,20,,-11018.838858542105
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,21,,-10486.188575846207
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,22,,-10060.69830863607
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,23,,-9680.830608184948
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,24,,-9445.81016221213
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,25,,-9270.538365940178
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,26,,-8838.634415193104
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,27,,-8875.255301236371
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,28,,-8785.065450592378
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,29,,-8234.19044909917
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,30,,-8033.49486685891
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,31,,-8302.259359150316
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,32,,-8831.617227920093
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,33,,-9513.491422485487
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,34,,-10189.860417397935
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,35,,-11378.539179373476
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,36,,-12448.036144129152
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,37,,-13012.179764261162
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,38,,-13527.29098707488
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,39,,-13985.075475544701
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,40,,-14292.850222690702
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,41,,-14252.955439371806
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,42,,-13984.100493437905
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,43,,-13719.190462402054
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,44,,-13794.70185150721
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,45,,-13370.81842893614
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,46,,-12619.953731295938
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,47,,-12270.209116467824
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,48,,-11910.791594947234
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,49,,-11567.419536889847
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,50,,-11566.432679520987
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,51,,-11777.037640351067
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,52,,-11902.454589913743
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,53,,-11903.271971484352
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,54,,-11854.378172151119
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,55,,-11895.953203218638
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,56,,-11994.296389944075
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,57,,-11673.36047473918
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,58,,-11284.821047465077
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,59,,-11027.03653366239
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,60,,-10839.34611165225
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,61,,-10535.541234717863
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,62,,-10325.72831853113
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,63,,-10309.910587402364
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,64,,-10428.109365545606
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,65,,-10481.295812373994
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,66,,-10544.1910830217
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,67,,-10305.080225527074
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,68,,-9795.44529277527
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,69,,-9505.511198141448
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,70,,-9125.006379422439
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,71,,-8288.478006109728
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,72,,-7633.559910309607
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,73,,-7128.720610433746
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,74,,-6400.161806018217
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,75,,-5890.35545377992
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,76,,-5613.241885107264
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,77,,-5256.176801324742
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,78,,-4995.886194195101
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,79,,-4590.816500054257
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,80,,-3991.0601993494106
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,81,,-3274.8930285730444
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,82,,-2669.6521666753706
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,83,,-2420.405904269727
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,84,,-2336.1639213217354
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,85,,-2193.892705895552
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,86,,-2105.788244430517
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,87,,-1854.0703008904152
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,88,,-1579.2884115639092
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,89,,-1300.4665617082137
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,90,,-991.7857958392851
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,91,,-729.3591805123236
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,92,,-516.3525105314152
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,93,,-336.92651946382165
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,94,,-240.70013076583123
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,95,,-179.6704392251472
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,96,,-138.44055832238195
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,97,,-100.00878394473594
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,98,,-61.948636687542916
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,99,,-37.22549136642317
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,100,,-24.288461539245237
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,101,,-16.244561336758263
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,102,,-9.054643942160824
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,103,,-6.867237095675509
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,104,,-7.893467869096126
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,105,,-5.832418021469254
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,106,,-8.293240203338154
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,3,M-2028,107,,-0.6058334175702489
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,0,,7222.790684748766
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,1,,7448.274879471761
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,2,,7708.6311360240115
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,3,,7985.940832052236
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,4,,8267.042876824204
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,5,,7349.6657874530365
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,6,,8158.672988069385
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,7,,8613.1834501609
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,8,,9006.154564018394
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,9,,9423.238527606405
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,10,,9859.694955987923
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,11,,10466.26095562925
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,12,,10763.132146462105
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,13,,10756.399137957602
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,14,,10525.111035397102
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,15,,10022.327947349851
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,16,,9394.845625173783
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,17,,9096.316065594276
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,18,,9586.514943237235
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,19,,10465.562654998617
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,20,,10628.611850078192
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,21,,10148.297445579989
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,22,,9650.634054374204
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,23,,9127.488467391811
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,24,,8868.085755431968
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,25,,8792.80825872008
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,26,,8551.373066836662
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,27,,8540.484110025041
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,28,,8313.786906593485
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,29,,7795.476869465385
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,30,,7588.504682106878
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,31,,7684.708426087949
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,32,,8132.49076305905
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,33,,8887.590261333802
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,34,,9705.76234386353
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,35,,10780.36548288982
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,36,,11684.941627308677
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,37,,12365.00518935948
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,38,,12828.315775583527
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,39,,13113.105578042267
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,40,,13590.590125508634
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,41,,13795.230113018108
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,42,,13481.170573633217
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,43,,13322.560230518
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,44,,13496.151167600896
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,45,,13057.828044351249
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,46,,12478.398095454573
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,47,,12245.27620826781
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,48,,12181.305595507449
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,49,,12169.310239916495
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,50,,12215.46138141982
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,51,,12467.694820222225
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,52,,12773.813768892016
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,53,,12973.65134731633
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,54,,13021.632226721445
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,55,,13108.056915211446
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,56,,13453.88617322954
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,57,,13557.996688900312
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,58,,13218.74888093662
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,59,,12994.426428265415
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,60,,12964.555603180825
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,61,,13048.165348503173
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,62,,12836.349758483262
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,63,,13001.10971442947
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,64,,13595.084816191813
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,65,,13979.630484367015
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,66,,14388.71275772947
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,67,,14537.06038949153
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,68,,14402.125781524219
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,69,,14028.195143026085
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,70,,13562.940432532767
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,71,,13059.474980169625
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,72,,12710.17683768184
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,73,,12323.527767009444
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,74,,11520.255259408981
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,75,,11016.459758471483
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,76,,11012.268938799016
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,77,,10601.240584130961
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,78,,10580.909352462917
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,79,,10206.286907954021
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,80,,9103.362052637642
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,81,,7964.509427118704
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,82,,6938.768258554544
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,83,,6593.650945134464
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,84,,6568.873320724211
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,85,,6579.9533420581765
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,86,,6486.58360365733
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,87,,5987.766609125077
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,88,,5236.898030112437
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,89,,4503.884074558519
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,90,,3711.9854944196254
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,91,,2911.087941005417
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,92,,2152.5239232613094
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,93,,1574.7192763862486
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,94,,1163.6607914060894
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,95,,890.2453819150716
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,96,,633.739489775345
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,97,,414.8591691857364
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,98,,271.1568685222168
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,99,,188.59315952722537
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,100,,103.11905902514806
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,101,,71.54528342506264
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,102,,47.410040332260394
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,103,,32.309812569196595
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,104,,22.128914553435433
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,105,,16.80863534458384
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,106,,24.96886054484766
+15,Population  Pyramid Mid-Year Population 2023 vs 2028,4,M-2028,107,,0.0
